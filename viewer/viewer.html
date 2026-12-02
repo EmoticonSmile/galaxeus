@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Image</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <style>
+    #viewer {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1;
+      padding: 48px;
+      box-sizing: border-box;
+    }
+    #viewer img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+    #close-btn {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      z-index: 2;
+      padding: 10px 20px;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      border: 1px solid #fff;
+      cursor: pointer;
+      font: inherit;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Canvas for the stars -->
+  <canvas id="star-bg"></canvas>
+
+  <div id="viewer">
+    <img id="pic" alt="">
+  </div>
+
+  <button id="close-btn" onclick="goBack()">close</button>
+
+  <script>
+    const name = new URLSearchParams(location.search).get('img');
+    if (name) document.getElementById('pic').src = name;
+
+    function goBack() { history.length > 1 ? history.back() : window.close(); }
+
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') goBack();});
+  </script>
+
+  <script src="../js/stars.js"></script>
+
+</body>
+</html>

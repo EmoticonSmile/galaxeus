@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxeus Clips</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        .yt-btn { display: inline-block; padding: 7px 14px; margin: 10px 0 18px; background: #c00; color: #fff; font: bold 0.85em sans-serif; text-decoration: none; border-radius: 5px; }
+        .yt-btn:hover { background: #900; }
+        .yt-card { display: flex; justify-content: space-between; align-items: center; gap: 12px; max-width: 640px; padding: 12px 16px; margin-bottom: 10px; border: 1px solid #333; border-radius: 6px; color: #fff; text-decoration: none; transition: 0.15s; }
+        .yt-card:hover { transform: translateX(4px); border-color: #c00; }
+        .yt-card small { display: block; color: #aaa; margin-top: 3px; }
+        .yt-badge { font: bold 0.8em monospace; padding: 4px 8px; background: #1a1a1a; border-radius: 4px; white-space: nowrap; text-align: right; }
+    </style>
+</head>
+
+<body>
+
+<!-- Canvas for the stars -->
+<canvas id="star-bg"></canvas>
+
+<!-- Page content -->
+<div class="content">
+
+<div class="header-style-sub">
+    <img src="clips-crt.webp" alt="Galaxeus clips on Youtube">
+</div>
+
+<a href="../index.html" class="back-button">back</a>
+
+<p>Want to see what bare-metal x86 assembly can really do, without fiddling around with ancient hardware or emulators? :-) Watch the clips below to see and hear <b>Galaxeus</b> running live on real vintage hardware - complete with the secondary MDA telemetry screen, the custom floppy booter with built-in disk cloning, instant diskless ROM booting, and a buttery-smooth 89 Hz / 89 FPS run on a 16-bit!&nbsp;ISA&nbsp;VGA card without a single frame drop.</p>
+
+<a class="yt-btn" href="https://youtube.com/@pling-sr" target="_blank" rel="noopener">&#9654; Pling's YouTube Channel</a>
+
+<a class="yt-card" href="https://www.youtube.com/watch?v=UHV5c2CAAtw" target="_blank" rel="noopener">
+    <div><b>Galaxeus I - Floppy Boot &amp; 8-Bit ISA VGA</b><small>544&times;480 @ 16 colors on an OTI-VGA card with live MDA debug output</small></div>
+    <span class="yt-badge">67 Hz / 67 FPS</span>
+</a>
+
+<a class="yt-card" href="https://www.youtube.com/watch?v=tH4PR9Uwhdg" target="_blank" rel="noopener">
+    <div><b>Galaxeus II - Diskless EPROM Boot on Real CRT</b><small>Booting directly from a 64 KB network card ROM with CMOS high scores</small></div>
+    <span class="yt-badge">78 Hz / 78 FPS</span>
+</a>
+
+<a class="yt-card" href="https://www.youtube.com/watch?v=MDW9Y0tLP48" target="_blank" rel="noopener">
+    <div><b>Galaxeus III - Pushing the MCT-VGA-16 Card</b><small>Custom VGA timing parameters driving Galaxeus to warp speed</small></div>
+    <span class="yt-badge">89 Hz / 89 FPS &#128064;<br>- holy shit, lol!</span>
+</a>
+
+<a href="../index.html" class="back-button left">back</a>
+
+</div>
+
+<script src="../js/stars.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxeus Downloads</title>
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <style>
+      .dl   { margin: 24px 0; }
+      .dl a {
+             display: inline-block;
+             padding: 6px 16px;
+             background: #007bff;
+             color: #fff;
+             font-weight: bold;
+             text-decoration: none;
+             border-radius: 4px;
+       }
+      .dl a:hover { background: #3399ff; }
+      .dl small { display: block; margin: 8px 0 4px; opacity: .8; }
+      .dl code { opacity: .7; }
+    </style>
+</head>
+
+<body>
+
+<!-- Canvas for the stars -->
+<canvas id="star-bg"></canvas>
+
+<!-- Page content -->
+<div class="content">
+    
+<div class="header-style-sub">
+<img src="downloads-crt.webp" alt="Downloads">
+</div>
+
+<a href="../index.html" class="back-button">back</a>
+
+
+<p>Want to take <b>Galaxeus</b> for a spin? Grab the files below to run it in real DOS or DOSBox, boot it straight from a real floppy disk (assuming you can still find one without bad sectors!), or burn it onto a 64 KB EPROM for a true diskless network card boot. No multi-gigabyte updates, no bloated game engines - just 55.1 KB of hand-crafted x86 code where every single byte had to earn its place. And yet there is still more than 8 KB of free memory real estate left!</p>
+
+<br>
+
+<div class="dl">
+  <a href="GALAXEUS.ZIP" download onclick="hit('dos')">GALAXEUS.ZIP</a>
+  <small>Galaxeus v8.40.5 for DOS</small>
+  <code>Total downloads: <span id="dos">...</span></code>
+</div>
+
+<div class="dl">
+  <a href="GALAXEUS.IMG" download onclick="hit('img')">GALAXEUS.IMG</a>
+  <small>Galaxeus v8.40.5 1.44 MB Floppy Booter Image</small>
+  <code>Total downloads: <span id="img">...</span></code>
+</div>
+
+<div class="dl">
+  <a href="GALAXEUS.BIN" download onclick="hit('rom')">GALAXEUS.BIN</a>
+  <small>Galaxeus v8.40.5 64 KB BOOT ROM for NICs</small>
+  <code>Total downloads: <span id="rom">...</span></code>
+</div>
+
+<a href="../index.html" class="back-button left">back</a>
+
+</div>
+
+<script>
+const api = 'https://countapi.mileshilliard.com/api/v1/';
+const prefix = 'pling-galaxeus-x7k2q-';
+
+function count(id, action) {
+  fetch(api + action + '/' + prefix + id, { keepalive: true })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => document.getElementById(id).textContent = d.value ?? 0)
+    .catch(() => document.getElementById(id).textContent = 'n/a');
+}
+
+function hit(id) { count(id, 'hit'); }
+
+count('dos', 'get');
+count('img', 'get');
+count('rom', 'get');
+</script>
+
+
+<script src="../js/stars.js"></script>
+ 
+</body>
+</html>

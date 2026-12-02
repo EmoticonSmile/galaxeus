@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pling's Galaxeus Page</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- canvas for the stars -->
+<canvas id="star-bg"></canvas>
+
+<!-- page content -->
+<div class="content">
+    
+<div class="header-style">
+<img src="index-crt.webp" alt="Welcome to Galaxeus">
+</div>
+
+<nav style="text-align: center; margin-bottom: 30px; font-family: sans-serif;">
+  <a href="clips/clips.html"         style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[Clips]</a>
+  <a href="cabinet/cabinet.html"     style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[The&nbsp;Arcade&nbsp;Machine]</a>
+  <a href="story/story.html"         style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[The&nbsp;Story]</a>
+  <a href="downloads/downloads.html" style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[Downloads]</a>
+  <a href="readme/readme.html"       style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[Readme]</a>
+  <a href="impressum/impressum.html" style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[Impressum]</a>
+</nav>
+
+<div style="text-align: center;">
+    <a href="viewer/viewer.html?img=../pics/scr_main-crt.webp">
+    <img src="pics/scr_main-crt.webp"
+         alt="Galaxeus title screen"
+         style="width: clamp(280px, 45%, 360px); max-width: 100%; height: auto; margin: 15px 10px; opacity: 0.85;">
+    </a>
+    <a href="viewer/viewer.html?img=../pics/scr_game-crt.webp">
+    <img src="pics/scr_game-crt.webp"
+         alt="Galaxeus gameplay"
+         style="width: clamp(280px, 45%, 360px); max-width: 100%; height: auto; margin: 15px 10px; opacity: 0.85;">
+    </a>
+</div>
+
+<p>Welcome to <b>Galaxeus</b> - an authentic &rsquo;80s DOS and bare-metal arcade shooter written entirely in x86 assembly language. Built specifically for vintage ISA PC hardware, it delivers an industrial-quality &rsquo;80s arcade experience on four-decade-old machines rarely seen before.</p>
+
+<p>Back in the 1980s, arcade machines in malls and fast-food joints were in a league of their own, while home computers usually got simplified, clunky, and often disappointing ports. Over the past decades, I worked on this ambitious project to close that gap. Galaxeus is engineered to run smoothly on even the slowest 386 ISA bus hardware. Even a puny 8-bit ISA VGA will be sufficient to experience the full speed at a rock-solid 67 frames per second at 16-color high-res. Crafted in pure assembly with no frameworks or abstractions, it squeezes every bit of performance out of old hardware to capture that true arcade feel.</p>
+
+<figure class="shots">
+   <a href="viewer/viewer.html?img=../pics/scr_tele-crt.webp"><img src="pics/scr_tele-crt.webp" alt="In-Game Telemetry"></a>
+   <figcaption>In-Game Telemetry</figcaption>
+</figure>
+
+<p>As a decadently nerdy bonus, simply having an extra MDA or Hercules card installed automatically activates a dedicated text display for debugging and live in-game telemetry.</p>
+
+<p>Just like a real arcade machine, Galaxeus features an attract mode. If you leave it alone on the title screen, it starts playing short demos to show off the game. And it doesn't just fly around erratically like I drive my car on the autobahn after coding for 12 hours straight. I built a custom system so it looks like a real human is holding the joystick, pulling off proper maneuvers, last-second dodges, and timed shots. I wanted the cabinet to feel alive when nobody is playing. Basically, it's my own little piece of fake AI. It actually went through a kind of heavy training, playing 65536 games - nothing like what you might have in mind, though. At the end of the day, it's still fake AI, but it works surprisingly well and I'm quite proud of it. The whole thing fits into just 140 bytes. &#128527;</p>
+
+<br>
+
+<p>Other hardware-level features include saving high scores to the battery-backed CMOS, direct LPT LED control, Boot ROM support, and a bare-metal Floppy Booter with configuration and disk-cloning options.</p>
+
+<figure class="shots">
+   <a href="viewer/viewer.html?img=../pics/scr_hi-crt.webp"><img src="pics/scr_hi-crt.webp" alt="Enter Your Tag"></a>
+   <figcaption>A Hi-Score the CMOS will remember!</figcaption>
+</figure>
+
+<p>Galaxeus comes with everything you need to build an OS-less, solid-state, ROM-based arcade machine with no moving parts, like a hard drive or floppy disk. In fact, I built one.</p> 
+
+<p>I wrote my first lines of code back in 1982, and I&rsquo;ve woven many tricks and ideas picked up along the way directly into Galaxeus. Over the last decades, I've found modern development's endless layers of abstraction getting increasingly overwhelming and disconnected. Building modern apps feels more like snapping pre-made blocks together rather than engineering something from the ground up. Vibe coding is the final nail in the coffin. As someone who views coding as a true craft, I miss the hands-on joy of understanding a system down to its roots.</p>
+
+<p>With Galaxeus, I wanted to chop every binary vegetable and blend every digital spice from scratch, right down to the bare metal. The journey was just as much about mastering the quirks of classic hardware as it was about finishing the game - guided by a manic motto: solving yet-unsolved challenges unique to decades-old hardware. Seeing what you can achieve in pure assembly really puts the bloat of modern software into perspective, I can tell you.</p>
+
+<br>
+
+<p>The origin of this project goes all the way back to my childhood. When I was eleven years old in 1981, I saw my very first real arcade machine inside a showman's caravan at a local funfair, and I was instantly hooked. It was a bit like my own Harry Potter moment, stumbling into a hidden, magical world, even though I didn't have a clue how any of it worked back then.</p>
+
+<figure class="shots">
+    <a href="viewer/viewer.html?img=../pics/galaxian-crt.webp"><img src="pics/galaxian-crt.webp" alt="Namco Galaxian"></a>
+    <figcaption>Original Galaxian</figcaption>
+</figure>
+
+<p>The game I played was <i>Galaxian</i>, which inspired the name of this project. That moment sparked a lifelong fascination with computers and science, making me want to understand how machines like that work and learn how to build one myself. After all these years, turning that childhood memory into a real arcade cabinet has been my favorite way to unwind and recharge my mental batteries.</p>
+
+<p>So Galaxeus is my nostalgic reminder of why so many of us fell in love with computing in the first place. Every single byte serves a purpose, every wire has a story, and the magic is still very real.</p>
+
+<p>Unfortunately, Galaxeus won't run as smoothly under DOSBox variants as it does on native hardware. This is due to a fundamental architectural flaw in the emulator: both DOSBox and DOSBox-X experience audio stuttering whenever the emulated frame rate exceeds the monitor's actual refresh rate. This happens because they tie video frames and audio data together into tight, interdependent chunks. The README provides tips on how to mitigate this. 86Box does a better job, but is still not as good as real hardware. Ultimately, I highly recommend running Galaxeus on real hardware - I promise the smoothness, crispness, and authentic arcade feel will amaze you!</p>
+
+<p><b>Controls: Galaxeus uses standard MAME keys to insert coins and start a 1- or 2-player game.</b></p> 
+
+<table style="width: 100%; max-width: 480px;">
+    <thead>
+        <tr>
+            <th style="width: 30%; text-align: left;">Key</th>
+            <th style="width: 70%; text-align: left;">Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>1</td><td>1 Player</td></tr>
+        <tr><td>2</td><td>2 Players</td></tr>
+        <tr><td>5, 6</td><td>Insert Coin</td></tr>
+        <tr><td>Space, Ctrl</td><td>Fire Ship's Missile</td></tr>
+        <tr><td>Left, Right</td><td>Move Ship</td></tr>
+    </tbody>
+</table>
+
+<br>
+
+<p><a href="downloads/downloads.html">Download Galaxeus</a> and see what it can do on your retro setup.</p>
+
+</div>
+ 
+<script src="js/stars.js"></script>
+
+</body>
+</html>
