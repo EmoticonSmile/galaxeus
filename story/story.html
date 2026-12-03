@@ -22,21 +22,21 @@
 
 <a href="../index.html" class="back-button">back</a>
 
-<a href="../viewer/viewer.html?img=../pics/funfare-mosaic.webp"><img src="../pics/funfare-mosaic.webp" alt="Funfare mosaic" class="story-mosaic"></a>
+<a href="../viewer/viewer.html?img=../pics/funfare-crt.webp"><img src="../pics/funfare-crt.webp" alt="Funfare mosaic" class="story-mosaic"></a>
 
 <p>It was the countryside in autumn 1982. By six o'clock the light was gone, the footpaths were wet with rain, and the streets reflected the lamplight. Jackets hung damp in the wardrobe, and well-worn boots stood on the doormat. TVs made the windows flicker blue in the evening. And everything was slower. That's when it all started.</p>
 
-<p>Nothing much ever happened in our quiet corner of the world, until a small machine arrived in the kid's bedroom - connected to an old black-and-white TV from a mail-order catalogue with a cheap coax cable. When we switched it on, the picture rolled until it stopped, and then the cursor sat there like a door to another world being half open. The cassette keys clicked. The tape hissed. We watched the loading bars on the screen, heads together, warm sweaters smelling of autumn and rain. Tension rose. Then came letters. Then grainy pictures. Then a kind of beepy music. A spaceship moved when you pressed a key. A Manic Miner journeyed through ancient caverns. A star fell through the dark, looping on your own binary spell. It was closer to real magic than it would ever be again.</p>
+<p>Nothing much ever happened in our little village, until a small machine arrived in the kid's bedroom - connected to an old black-and-white TV from a mail-order catalogue with a cheap coax cable. When we switched it on, the picture rolled until it stopped, and then the cursor sat there like a door to another world being half open. The cassette keys clicked. The tape hissed. We watched the loading bars on the screen, heads together, warm sweaters smelling of autumn and rain. Tension rose. Then came letters. Then grainy pictures. Then a kind of beepy music. A spaceship moved when you pressed a key. There was Manic Miner, journeying through ancient caverns. Stars fell through the dark, looping on your own binary spell.</p>
 
-<p>Nobody knew a new era was coming. It just arrived like a weather front, inside catalogues and carried home in cardboard boxes. Suddenly it was all around. We were still supposed to do our homework, and school still started early, but the evenings became longer inside that little television glow. The world was becoming smaller and bigger at the same time, unknowingly expanding right there on our bedroom desk.</p>
+<p>Nobody knew a new era was coming. It just arrived like a weather front, inside catalogues and carried home in cardboard boxes. Suddenly it was all around. We were still supposed to do our homework, and school still started early, but the evenings became longer inside that little television glow. The world was becoming smaller and bigger at the same time, expanding right there on our bedroom desk.</p>
 
-<p>I learned the patience of cassette tapes and the prayer of <code>LOAD ""</code>. I learned that counting starts from zero, and that trial and error is the best way to understand something. I typed in what the computer magazines printed and learned by watching how more gifted fellows practiced their craft. There was a real closeness to it: your ear pressed against the case, listening to the tape drive spin, feeling the machine getting warm under your hands, and the static aura of the TV's glass screen almost touching your nose. These November evenings stayed with me throughout my life: that first-time brightness, and the way a small screen could make a little room feel like open space.</p>
+<p>I learned the patience of cassette tapes and the prayer of <code>LOAD ""</code>. I learned that counting starts from zero, and that trial and error is the best way to understand something. I typed in what the computer magazines printed and learned by watching how more gifted fellows practiced their craft. There was a real closeness to it: your ear pressed against the case, listening to the tape drive spin, feeling the machine getting warm under your hands, and the static aura of the TV's glass screen almost touching your nose. These November evenings stayed with me throughout my life: that first brightness, and the way a small screen could make a little room feel like open space.</p>
 
-<p>Copied tapes went from hand to hand as forbidden treasures. Those fortunate enough to have wealthier parents or generous grandparents had floppy disk drives, which most of us looked upon with envy. Still, the mighty arcade machines in the greasy German fries joints (Pommesbuden) always played in a league of their own. At home, we only got pale imitations, clumsy downgrades that never came close to that industrial-grade arcade quality.</p>
+<p>Copied tapes went from hand to hand as forbidden treasures. Those fortunate enough to have wealthier parents or generous grandparents had floppy disk drives, which most of us looked upon with envy. Still, the mighty arcade machines in the greasy German fries joints (Pommesbuden) always played in a league of their own. At home, we only got pale imitations, clumsy downgrades that never came close to the real thing.</p>
 
 <p>So I always wondered: If you just tried hard enough, if you pushed the machine to its absolute limit, couldn't you achieve that arcade perfection right there on your own desk?</p>
 
-<p><b>Galaxeus</b> grew out of exactly that feeling. I wanted absolute control: the fluid motion, the clean shot - and I wanted to understand the machine from its roots. Assembly was the only way to go: direct, at the lowest level, and optimized with OCD-level attention to detail. Every single line of code is so close to the hardware that you can almost feel its heartbeat.</p> 
+<p><b>Galaxeus</b> grew out of exactly that feeling. I wanted absolute control: the fluid motion, the clean shot - and I wanted to understand the machine from its roots. I wanted to push the hardware we had back then to its limits, and build something that could have felt at home in that era. Assembly was the only way to go: direct, at the lowest level, and optimized with OCD-ish attention to detail. Every single line of code is so close to the hardware that you can almost feel its heartbeat.</p> 
 
 <p>I am incredibly happy with the result: the entire executable is only 55.1 KB, and it is fast. Very fast indeed. It easily runs at 544 x 480 at 67 Hz / 67 FPS on the slowest 80386 I could find. Every piece of hardware I tested maintained a steady 75 Hz / 75 FPS without any lag or stutter. However, since the speed scales directly with the framerate, I locked it by default at 67 Hz to preserve the exact pace of the gameplay the engine was designed for. Decades of coding tricks discovered since those early days are woven into every line of code. Even a 386SX running at only 16 MHz with an 8-bit ISA VGA card delivers this smooth performance.</p>
 
@@ -45,11 +45,11 @@
 <p>Your thoughts and comments are always welcome, so please feel free to reach out by email:
 <a href="#mail"
    onclick="this.href='mai'+'lto:'+'pling.core'+'@'+'gmx.de'; return true;"
-   style="text-decoration: none; unicode-bidi: bidi-override; direction: rtl;">ed.xmg@eroc.gnilp</a></p>
+   style="text-decoration: none; unicode-bidi: bidi-override; direction: rtl;">ed.xmg@eroc.gnilp</a>
+</p>
 
-
+<br>
 <h3 class="section-title">---- THE CODE ----</h3>
-
 
 <p>No high-level programming language was used for Galaxeus, nor for the tools around it. Everything is written in assembly, even the custom meta-tools that generate include files from ASCII graphics and convert binary sound samples into raw definition sequences that can be fed directly to the assembler.</p>
 
