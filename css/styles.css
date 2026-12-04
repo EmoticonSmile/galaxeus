@@ -131,6 +131,11 @@ img {
     display: block;
 }
 
+/* dos text: can be used for vars, commands and batches */
+code.dos-txt {
+    font-size: 1.25em;
+}
+
 /* links readable on the dark background */
 a {
     color: #3399ff;
