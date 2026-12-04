@@ -6,7 +6,7 @@ const ctx = canvas.getContext('2d');
 // 0.1 = very slow if the user has enabled "reduced motion" on operating system level
 // const slow = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0.1 : 1;
 
-const slow =1
+const slow = 1;
 
 let stars = [];
 const starCount = 250;
@@ -26,7 +26,7 @@ function createStars() {
             y: Math.random() * canvas.height,
             r: Math.random() * 1.5 + 0.5,
             speed: Math.random() * 4.5 + 0.5,
-            alpha: Math.random() * 0.8 + 0.2
+            fill: `rgba(255, 255, 255, ${Math.random() * 0.8 + 0.2})`
         });
     }
 }
@@ -39,7 +39,7 @@ function animate(time) {
 
     ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-    stars.forEach(star => {
+    for (const star of stars) {
         // move star to the left
         star.x -= star.speed * dt * slow;
 
@@ -51,9 +51,9 @@ function animate(time) {
 
         ctx.beginPath();
         ctx.arc(star.x, star.y, star.r, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(255, 255, 255, ${star.alpha})`;
+        ctx.fillStyle = star.fill;
         ctx.fill();
-    });
+    }
 
     requestAnimationFrame(animate);
 }
