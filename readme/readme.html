@@ -1,10 +1,10 @@
 <!DOCTYPE html>
- <html lang="en">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Readme</title>
+    <title>Galaxeus - Readme</title>
     <link rel="stylesheet" href="../css/styles.css">
 
     <style>
@@ -46,11 +46,11 @@
     <figcaption>The Service Screen</figcaption>
 </figure>
 
-<p>For convenience, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in. So you've got no excuses for a lousy high score.</p>
+<p>For convenience, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in. One excuse less for a lousy high score.</p>
 
 <p>But if you just woke up from a 30-year nap and don't know shit - take a deep breath. I've got good news and bad news.</p>
 
-<p>Good news first: I'll list the keys right below.</p>
+<p>Good news first: I'll list the keys below.</p>
 
 <p>Now the bad news: The president of the United States has become completely delulu. And you've got to live with it.</p>
 
@@ -106,7 +106,7 @@
 
 <p>Optional features:</p>
 <ul>
-    <li>Parallel Port card</li>
+    <li>Parallel port card</li>
     <li>MDA card</li>
 </ul>
 
@@ -128,14 +128,14 @@ For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h,
 
 <p>These settings will be used regardless of whether a <code class="dos-txt">BLASTER</code> environment variable is present or not. Any settings provided on the command line override the values defined via <code class="dos-txt">BLASTER</code>, though.</p>
 
-<p>Galaxeus inherently detects the presence of an optional MDA card and will then automatically send game telemetry and debug data to the text display. This is a unique feature with a certain coolness factor, and I highly recommend giving it a try.</p> 
+<p>Galaxeus automatically detects the presence of an optional MDA card and will then send game telemetry and debug data to the text display. This is a unique feature with a certain coolness factor, and I highly recommend giving it a try.</p> 
 
 <br>
 <br>
 
 <h3 class="section-title">*** LEDs ***</h3>
 
-<p>If LPT ports are found, Galaxeus will assume that there are LEDs connected to the <strong>highest Port</strong> and set them accordingly:</p> 
+<p>If LPT ports are found, Galaxeus will assume that there are LEDs connected to the <strong>highest port</strong> and set them accordingly:</p> 
 
 <figure class="shots">
     <a href="../viewer/viewer.html?img=../pics/leds-crt.webp"><img src="../pics/leds-crt.webp" alt="Illuminated Buttons"></a>
@@ -170,7 +170,7 @@ Visual pinout of the PC's female LPT Backplate
 <br>
 <br>
 
-<h3 class="section-title">*** DOSBox variants ***</h3>
+<h3 class="section-title">*** DOSBox and Friends ***</h3>
 
 <p>To view the debug/real-time game telemetry in DOSBox-X, start the emulator with a second monochrome display using:</p>
 
@@ -193,7 +193,7 @@ vsyncrate = 60
   <p class="warning-title"><b>*** IMPORTANT WARNING &amp; DISCLAIMER ***</b></p>
   <p class="warning-title"><b>PLEASE READ BEFORE USING THE TUNING PARAMETERS DESCRIBED BELOW (/C, /V, /H)</b></p>
   <p><b>Hardware Risk for Vintage Equipment:</b><br><br>
-  DO NOT attempt to use the /C, /V, or /H tuning parameters on old, rare, or valuable collector's CRT monitors. Setting these values too aggressively can physically destroy vintage "fixed sync" CRT hardware. Use ONLY modern, robust multisync CRT equipment for testing!</p>
+  DO NOT attempt to use the /C (/C0 is safe!), /V, or /H tuning parameters on old, rare, or valuable collector's CRT monitors. Setting these values too aggressively can physically destroy vintage "fixed sync" CRT hardware. Use ONLY modern, robust multisync CRT equipment for testing!</p>
   <p><b>Compatibility Note for TFT/LCD Displays:</b><br><br>
   Trying modes above 75 Hz on TFT or LCD displays is not recommended. Most modern flat panels cannot interpret frequencies past 75 Hz and will either go blank, display an "Out of Range" error, or malfunction entirely.</p>
   <p class="warning-title"><b>Use these advanced tuning features at your own risk!</b></p>
@@ -223,7 +223,7 @@ vsyncrate = 60
 <br>
 <br>
 
-<h3 class="section-title">*** Exotic real hardware ***</h3>
+<h3 class="section-title">*** Exotic Real Hardware ***</h3>
 
 <p>If you are playing on an old portable computer with an LCD or early TFT display, the exotic display controller may struggle with Galaxeus's 67 Hz vertical refresh rate. Again you can start the game with the /C0 switch, which forces the VGA to use a 25 MHz pixel clock and a 60 Hz vertical refresh rate:</p>
 
@@ -236,7 +236,7 @@ vsyncrate = 60
 <br>
 <br>
 
-<h3 class="section-title">*** Testing the limits ***</h3>
+<h3 class="section-title">*** Testing the Limits ***</h3>
 
 <p>If you're still with me at this point, I guess you're ready for some more adventurous experiments. Maybe you want to push things a little further on your precious pieces of '80s electroscrap? See what they can achieve under maximum stress?<br></p>
 <p>You can increase the VGA's H-sync rate via the /Hx switch, which reduces the horizontal total by x character clocks:</p>
@@ -257,14 +257,20 @@ vsyncrate = 60
    <li><code>GALAXEUS.COM /H18      &rarr; Gets you to 80 Hz / 80 FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
    <li><code>GALAXEUS.COM /H32      &rarr; Gets you to 89 Hz / 89 FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
 </ul>
+<br>
+<p>The /H switch can be combined with /C. With a different clock, the resulting rates start from that clock's base rate instead, for example from 60 Hz with /C0:</p>
+
+<ul>
+   <li><code>GALAXEUS.COM /C0 /H4 &rarr; Combines both switches (starts from 60 Hz instead of 67.4 Hz) and gets you to about 62.8 Hz</code></li>
+</ul>
 
 <br>
 <br>
 
-<p><b>HARDWARE LIMITATIONS:</b></p>
+<h4>HARDWARE LIMITATIONS:</h4>
 
 <p>How high you can go depends on your VGA card's VRAM speed, CRT Controller, and DAC. However, all VGA cards I tested reached at least 75 Hz before showing problems. Tests show that one can expect the majority of cards to reach 78 Hz.</p>
-<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA pushed a solid 89 Hz / 89 FPS on CRT on my slow 80386SX test bench - completely free of stutter or visual distortion. Delivering that level of performance on a 386SX is extraordinarily fast:</p>
+<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA pushed a solid 89 Hz / 89 FPS on CRT on my slow 80386SX test bench - completely free of stutter or visual distortion. Delivering that level of performance on a 386SX is extraordinary:</p>
 
 <p><i>Nobody has ever seen anything like this VGA card. 89 FPS. Tremendous FPS. The best FPS. Some say we might call it the Trump Card. Nobody knows more about 386SX performance than this guy. Nobody. And that card? Beautiful card. Absolutely beautiful.</i></p>
 
@@ -295,7 +301,7 @@ vsyncrate = 60
    <li><code>GALAXEUS.COM /I &rarr; Ignore CPU benchmark result at startup</code></li>
 </ul>
 
-<p>This may crash the system if it is too slow to handle the IRQ frequencies. However, you can still give it a try. &#129310;</p>
+<p>This may crash the system if it is too slow to handle the IRQ frequencies. However, you can give it a try. &#129310;</p>
 <br>
 
 <a href="../index.html" class="back-button left">back</a>
