@@ -35,7 +35,7 @@
 <br>
 <p>I highly recommend taking a moment to read this; it will show you all available options and may offer some guidance should you encounter any difficulties.</p>
 
-<p>There is no setup required. Just run <code>GALAXEUS.COM</code> at the DOS prompt in the game directory, or double-click <code>GALAXEUS.COM</code> under Windows 3.x or Windows 95/98, and it is ready to play.</p>
+<p>There is no setup required. Just run <code class="dos-txt">GALAXEUS.COM</code> at the DOS prompt in the game directory, or double-click <code class="dos-txt">GALAXEUS.COM</code> under Windows 3.x or Windows 95/98, and it is ready to play.</p>
 
 <br>
 
@@ -46,9 +46,16 @@
     <figcaption>The Service Screen</figcaption>
 </figure>
 
-<p>There is also a built-in service screen (press <b>F2</b>) for display calibration. It disables border clipping and fills the border with a checkerboard pattern, allowing your monitor's auto-adjust feature to center the image properly. You can also reset the high score from the service screen by pressing <b>F1</b>. Resetting the high score works on the main title screen too, though not during active gameplay or attract mode.</p>
+<p>For convenience, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in. So you've got no excuses for a lousy high score.</p>
 
-<p>For convenience, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in:</p>
+<p>But if you just woke up from a 30-year nap and don't know shit - take a deep breath. I've got good news and bad news.</p>
+
+<p>Good news first: I'll list the keys right below.</p>
+
+<p>Now the bad news: Donald Trump is president of the United States. For the second time now... and he's completely delulu.</p>
+
+<p>There is a built-in service screen for display calibration, which you can access by pressing F2. It disables border clipping and fills the border with a checkerboard pattern, allowing your monitor's auto-adjust feature to center the image properly. You can reset the high score by pressing F1. Both service functions work only on the main title screen; they are not available during active gameplay or attract mode.</p>
+
 
 <table style="width: 100%; max-width: 420px;">
     <thead>
@@ -106,14 +113,20 @@
 
 <p>All Sound Blaster and compatible cards are supported, including the very first Sound Blaster 1.0.</p>
 
-<p>Please ensure that the BLASTER environment variable is set in your <code>AUTOEXEC.BAT</code> to enable sound. If you encounter silence, check this setting.
+<p>Please ensure that the <code class="dos-txt">BLASTER</code> environment variable is set in your <code class="dos-txt">AUTOEXEC.BAT</code> to enable sound. If you encounter silence, check this setting.
 For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h, and DMA channel 1, simply add this line:</p>
 
-<pre>SET BLASTER=A220 I5 D1</pre>
+<ul style="list-style-type: none;">
+   <li><code>SET BLASTER=A220 I5 D1</code></li>
+</ul>
 
 <p>You can also provide the Sound Blaster settings directly on the command line. For example:</p>
-<pre>GALAXEUS.COM A220 I5 D1</pre>
-<p>These settings will be used regardless of whether a BLASTER environment variable is present or not. Any settings provided on the command line override the values defined via BLASTER, though.</p>
+
+<ul style="list-style-type: none;">
+   <li><code>GALAXEUS.COM A220 I5 D1</code></li>
+</ul>
+
+<p>These settings will be used regardless of whether a <code class="dos-txt">BLASTER</code> environment variable is present or not. Any settings provided on the command line override the values defined via <code class="dos-txt">BLASTER</code>, though.</p>
 
 <p>Galaxeus inherently detects the presence of an optional MDA card and will then automatically send game telemetry and debug data to the text display. This is a unique feature with a certain coolness factor, and I highly recommend giving it a try.</p> 
 
@@ -151,8 +164,7 @@ Visual pinout of the PC's female LPT Backplate
 </pre>
 
 <p>
-    <em>Warning:</em> Be careful when fiddling around with LEDs on the LPT port, as these ports do not tolerate short circuits and can burn out instantly. 
-    Avoid using onboard ports; it is much safer to use cheap add-on cards. While some sources claim that certain ports cannot provide enough current to directly light up LEDs, testing across dozens of cards has shown that every single one was capable of providing the necessary current for modern LEDs.
+em>Warning:</em> Be careful when fiddling around with LEDs on the LPT port, as these ports and pins do not tolerate short circuits and can burn out instantly. Avoid using onboard ports; it is much safer to use cheap add-on cards. While some sources claim that certain ports cannot provide enough current to directly light up LEDs, testing across dozens of cards has shown that every single one was capable of providing the necessary current for modern LEDs.
 </p>
 
 <br>
@@ -161,18 +173,20 @@ Visual pinout of the PC's female LPT Backplate
 <h3 class="section-title">*** DOSBox variants ***</h3>
 
 <p>To view the debug/real-time game telemetry in DOSBox-X, start the emulator with a second monochrome display using:</p>
-<pre>dosbox-x.exe -display green</pre>
+
+<ul style="list-style-type: none;">
+   <li><code>dosbox-x.exe -display green</code></li>
+</ul>
 
 <p>Generally, Galaxeus won't run as smoothly under DOSBox as it does on native hardware. This is due to a fundamental architectural flaw: both DOSBox and DOSBox-X experience audio stuttering when the emulated frame rate is higher than the monitor's actual refresh rate. This occurs because the emulator links video frames and audio data into tight, interdependent chunks.</p>
 
-<p>With these settings in the <code>DOSBox-&lt;fork&gt;.conf</code>, you're on the safe side if the TFT of the host operating system runs at 60 Hz:</p>
+<p>With these settings in the <code class="dos-txt">DOSBox-&lt;fork&gt;.conf</code>, you're on the safe side if the TFT of the host operating system runs at 60 Hz:</p>
 
 <pre>
 vsyncmode = force
 vsyncrate = 60
 </pre>
 
-<br>
 <br>
 
 <div style="color: yellow; background: rgba(32, 32, 32, 0.5); border: 2px solid yellow; padding: 12px;">
@@ -185,6 +199,8 @@ vsyncrate = 60
   <p class="warning-title"><b>Use these advanced tuning features at your own risk!</b></p>
 </div>
 <br>
+<br>
+<br>
 
 <h3 class="section-title">*** 86Box ***</h3>
 
@@ -192,7 +208,9 @@ vsyncrate = 60
 
 <p>However, running Galaxeus at 60 Hz yields a much smoother result on all emulators:</p>
 
-<pre>GALAXEUS.COM /C0</pre>
+<ul style="list-style-type: none;">
+   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60 Hz screen refresh rate</code></li>
+</ul>
 
 <p>The /C switch is the pixel clock selector:</p>
 <ul>
@@ -208,7 +226,11 @@ vsyncrate = 60
 <h3 class="section-title">*** Exotic real hardware ***</h3>
 
 <p>If you are playing on an old portable computer with an LCD or early TFT display, the exotic display controller may struggle with Galaxeus's 67 Hz vertical refresh rate. Again you can start the game with the /C0 switch, which forces the VGA to use a 25 MHz pixel clock and a 60 Hz vertical refresh rate:</p>
-<pre>GALAXEUS.COM /C0</pre>
+
+<ul style="list-style-type: none;">
+   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60 Hz screen refresh rate</code></li>
+</ul>
+
 <p>Note: At 60 Hz, Galaxeus will run slower (about 11%), because its internal timing is synchronized to the display's vertical refresh. But at least it runs. &#128521;</p>
 
 <br>
@@ -216,15 +238,17 @@ vsyncrate = 60
 
 <h3 class="section-title">*** Testing the limits ***</h3>
 
-<p>On the other hand, you may want to explore the maximum that your card and display are capable of.<br></p>
-<p>You can increase the H-sync rate via the /Hx switch, which reduces the horizontal total by x character clocks:</p>
+<p>If you're still with me at this point, I guess you're ready for some more adventurous experiments. Maybe you want to push things a little further on your precious pieces of '80s electroscrap? See what they can achieve under maximum stress?<br></p>
+<p>You can increase the VGA's H-sync rate via the /Hx switch, which reduces the horizontal total by x character clocks:</p>
 
-<figure class="shots">^
+<figure class="shots">
     <a href="../viewer/viewer.html?img=../pics/89hz-crt.webp"><img src="../pics/89hz-crt.webp" alt="The Limit so far"></a>
     <figcaption>The Limit so far: 89 Hz!</figcaption>
 </figure>
 
 <p><code>GALAXEUS.COM /H1</code> will slightly increase it by around 0.71 Hz.</p>
+
+<p>This will make your silicon sweat a little more with each step upward.</p>
 
 <p>Examples:</p>
 <ul>
@@ -240,15 +264,18 @@ vsyncrate = 60
 <p><b>HARDWARE LIMITATIONS:</b></p>
 
 <p>How high you can go depends on your VGA card's VRAM speed, CRT Controller, and DAC. However, all VGA cards I tested reached at least 75 Hz before showing problems. Tests show that one can expect the majority of cards to reach 78 Hz.</p>
-<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA pushed a solid 89 Hz / 89 FPS on CRT on my slow 80386SX test bench - completely free of stutter or visual distortion. Delivering that level of performance on a 386SX is extraordinarily fast.</p>
-<p>Nevertheless, all TFTs I tested were incapable of interpreting a V-sync faster than 75 Hz. Therefore, I recommend trying to max out the settings only on modern multisync CRTs.</p>
+<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA pushed a solid 89 Hz / 89 FPS on CRT on my slow 80386SX test bench - completely free of stutter or visual distortion. Delivering that level of performance on a 386SX is extraordinarily fast:</p>
+
+<p><i>Nobody has ever seen anything like this VGA card. 89 FPS. Tremendous FPS. The best FPS. Some say we might call it the Trump Card. Nobody knows more about 386SX performance than this guy. Nobody. And that Trump Card? Beautiful card. Absolutely beautiful.</i></p>
+
+<p>Nevertheless, all TFTs I've tested were incapable of interpreting a V-sync faster than 75 Hz. Therefore, I recommend trying to max out the settings only on modern multisync CRTs.</p>
 
 <br>
 <br>
 
 <h3 class="section-title">*** Higher Vertical Resolutions ***</h3>
 
-<p>Fun fact: the Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline making it 481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
+<p>The Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline making it 481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
 
 <ul>
    <li><code>GALAXEUS.COM /V1 &rarr; Increases the resolution from 544 x 480 to 544 x 481.</code></li>
@@ -263,7 +290,11 @@ vsyncrate = 60
 <h3 class="section-title">*** CPU Speed ***</h3>
 
 <p>The program runs a small benchmark at startup and refuses to launch Galaxeus if the system is incapable of running at least 1014 cycles/ms. You can force it to ignore this with the /I switch:</p>
-<pre>GALAXEUS.COM /I &rarr; Ignore CPU benchmark result at startup</pre>
+
+<ul style="list-style-type: none;">
+   <li><code>GALAXEUS.COM /I &rarr; Ignore CPU benchmark result at startup</code></li>
+</ul>
+
 <p>This may crash the system if it is too slow to handle the IRQ frequencies. However, you can still give it a try. &#129310;</p>
 <br>
 
