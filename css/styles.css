@@ -46,17 +46,21 @@ img {
     padding-bottom: 72px;
 }
 
-.header-style-sub {
-    padding-bottom: 16px;
+.main-nav {
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: sans-serif;
 }
 
-.story-mosaic {
-    display: block;
-    width: 240px;
-    max-width: 100%;
-    height: auto;
-    margin: auto;
-    padding: 24px 0;
+.main-nav a {
+    margin: 0 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.header-style-sub {
+    padding-bottom: 16px;
 }
 
 .section-title {
@@ -98,7 +102,6 @@ img {
     margin-top: 32px;
 }
 
-
 /* the standard for the screenshots and pictures */
 .shots {
     float: right;
@@ -118,6 +121,16 @@ img {
     color: #aaa;
     margin-top: 10px;
 }
+
+.story-funfare {
+    display: block;
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    padding: 24px 0;
+}
+
 
 /* the ISA card figure: floats left with its own size and spacing */
 .shots.left.card {
