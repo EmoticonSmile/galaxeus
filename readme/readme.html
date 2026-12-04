@@ -178,7 +178,7 @@ Visual pinout of the PC's female LPT Backplate
    <li><code>dosbox-x.exe -display green</code></li>
 </ul>
 
-<p>Generally, Galaxeus won't run as smoothly under DOSBox as it does on native hardware. This is due to a fundamental architectural flaw: both DOSBox and DOSBox-X experience audio stuttering when the emulated frame rate is higher than the monitor's actual refresh rate. This occurs because the emulator links video frames and audio data into tight, interdependent chunks.</p>
+<p>Generally, Galaxeus won't run as smoothly under DOSBox as it does on native hardware. This is due to a fundamental architectural limitation: both DOSBox and DOSBox-X experience audio stuttering when the emulated frame rate is higher than the monitor's actual refresh rate. This occurs because the emulator somehow cuddles video frames and audio data into tight, interdependent chunks.</p>
 
 <p>With these settings in the <code class="dos-txt">DOSBox-&lt;fork&gt;.conf</code>, you're on the safe side if the TFT of the host operating system runs at 60 Hz:</p>
 
@@ -204,7 +204,7 @@ vsyncrate = 60
 
 <h3 class="section-title">*** 86Box ***</h3>
 
-<p>Galaxeus runs in 86Box better than under DOSBox, but still not as smoothly as on native hardware. Somehow, there is always some kind of microstutter when emulators try to translate the DOS game's native 67 Hz output to the 60 Hz refresh rate of the host OS TFT monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware.</p>
+<p>Galaxeus runs in 86Box better than under DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight microstutter when emulators try to translate the DOS game's native 67 Hz output to the 60 Hz refresh rate of the host OS TFT monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it runs faster, not slower, so no real problems here.</p>
 
 <p>However, running Galaxeus at 60 Hz yields a much smoother result on all emulators:</p>
 

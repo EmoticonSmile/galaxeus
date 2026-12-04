@@ -20,13 +20,13 @@
 <img src="index-crt.webp" alt="Welcome to Galaxeus">
 </div>
 
-<nav style="text-align: center; margin-bottom: 30px; font-family: sans-serif;">
-  <a href="clips/clips.html"         style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[Clips]</a>
-  <a href="cabinet/cabinet.html"     style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[The&nbsp;Arcade&nbsp;Machine]</a>
-  <a href="story/story.html"         style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[The&nbsp;Story]</a>
-  <a href="downloads/downloads.html" style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[Downloads]</a>
-  <a href="readme/readme.html"       style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[Readme]</a>
-  <a href="impressum/impressum.html" style="margin: 0 8px; text-decoration: none; font-weight: bold; color: #007bff;">[Impressum]</a>
+<nav class="main-nav">
+  <a href="clips/clips.html">[Clips]</a>
+  <a href="cabinet/cabinet.html">[The&nbsp;Arcade&nbsp;Machine]</a>
+  <a href="story/story.html">[The&nbsp;Story]</a>
+  <a href="downloads/downloads.html">[Downloads]</a>
+  <a href="readme/readme.html">[Readme]</a>
+  <a href="impressum/impressum.html">[Impressum]</a>
 </nav>
 
 <div style="text-align: center;">
@@ -42,9 +42,9 @@
     </a>
 </div>
 
-<p>Welcome to <b>Galaxeus</b> - an authentic &rsquo;80s DOS and bare-metal arcade shooter written entirely in x86 assembly language. Built specifically for vintage ISA PC hardware, it brings an authentic ’80s arcade experience to machines that are more than four decades old.</p>
+<p>Welcome to <b>Galaxeus</b> - an authentic &rsquo;80s DOS and bare-metal arcade shooter written entirely in x86 assembly language. Built specifically for vintage ISA PC hardware, it brings a real arcade-grade experience to machines that are more than four decades old.</p>
 
-<p>Back in the 1980s, arcade machines in malls and fast-food joints were in a league of their own, while home computers usually got simplified, clunky, and often disappointing ports. Over the past few decades, I've worked on this ambitious project to close that gap. Galaxeus is engineered to run smoothly on even the slowest vintage 386 hardware. Even a puny 8-bit ISA VGA card is enough to run it at a rock-solid 67 frames per second in a 16-color high-resolution mode. Written in pure assembly, with no frameworks or abstractions, it squeezes every bit of performance out of old hardware to capture that true arcade feel.</p>
+<p>Back in the 1980s, arcade machines in malls and fast-food joints were in a league of their own, while home computers usually got simplified, clunky, and often disappointing ports. Over the past few decades, I've worked on this ambitious project to close that gap. Galaxeus is engineered to run smoothly on the slowest vintage 386 hardware. Even a puny 8-bit ISA VGA card is enough to run it at a rock-solid 67 frames per second in a 16-color high-resolution mode. Written in pure assembly, with no frameworks or abstractions, it squeezes every bit of performance out of old hardware to capture that true arcade feel.</p>
 
 <figure class="shots">
    <a href="viewer/viewer.html?img=../pics/scr_tele-crt.webp"><img src="pics/scr_tele-crt.webp" alt="In-Game Telemetry"></a>
@@ -81,7 +81,7 @@
 
 <p>So Galaxeus is my nostalgic reminder of why so many of us fell in love with computing in the first place. Every single byte serves a purpose, every wire has a story, and the magic is still very real.</p>
 
-<p>Unfortunately, Galaxeus doesn't run quite as smoothly in DOSBox (or other emulators) as it does on real hardware. This is due to a fundamental limitation in how DOSBox and DOSBox-X handle audio and video: they tie video frames and audio data together in tightly coupled chunks. As a result, audio can stutter whenever the emulated frame rate exceeds the monitor's actual refresh rate. The README provides some tips on how to mitigate this.</p>
+<p>Unfortunately, Galaxeus doesn't run quite as smoothly in DOSBox (or other emulators) as it does on real hardware. This is due to a fundamental architectural limitation in how DOSBox and DOSBox-X handle audio and video: they tie video frames and audio data together in tightly coupled chunks. As a result, audio can stutter whenever the emulated frame rate exceeds the monitor's actual refresh rate. The Readme provides some tips on how to mitigate this.</p>
 
 <p>86Box handles things better, but still can't quite match real hardware. Ultimately, I highly recommend running Galaxeus on a real machine. I promise, the smoothness, crispness, and authentic arcade feel will amaze you!</p>
 
