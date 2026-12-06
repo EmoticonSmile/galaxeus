@@ -22,7 +22,7 @@
 
 <a href="../index.html" class="back-button">back</a>
 
-<a href="../viewer/viewer.html?img=../pics/funfare-crt.webp"><img src="../pics/funfare-crt.webp" alt="Funfare mosaic" class="story-funfare"></a>
+<a href="../viewer/viewer.html?img=../pics/funfaire-crt.webp"><img src="../pics/funfaire-crt.webp" alt="Funfaire mosaic" class="story-funfaire"></a>
 
 <p>It was the countryside in autumn 1982. By six o'clock the light was gone, the footpaths were wet with rain, and the streets reflected the lamplight. Jackets hung damp in the wardrobe, and well-worn boots stood on the doormat. TVs made the windows flicker blue in the evening. And everything was slower. That's when it all started.</p>
 
@@ -36,7 +36,7 @@
 
 <p>So I always wondered: If you just tried hard enough, if you pushed the machine to its absolute limit, couldn't you achieve that arcade perfection right there on your own desk?</p>
 
-<p><b>Galaxeus</b> grew out of exactly that feeling. I wanted absolute control: the fluid motion, the clean shot - and I wanted to understand the machine from its roots. I wanted to push the hardware we had back then to its limits, and build something that could have felt at home in that era. Assembly was the only way to go: direct, at the lowest level, and optimized with OCD-ish attention to detail. Every single line of code is so close to the hardware that you can almost feel its heartbeat.</p> 
+<p><b>Galaxeus</b> grew out of exactly that feeling. I wanted absolute control: the fluid motion, the clean shot - and I wanted to understand the machine from its roots. I wanted to push the hardware we had back then to its limits, and build something that could have felt at home in that era. Assembly was the only way to go: direct, at the lowest level, and optimized with borderline-OCD attention to detail. Every single line of code is so close to the hardware that you can almost feel its heartbeat.</p> 
 
 <p>I am incredibly happy with the result: the entire executable is only 55.1 KB, and it is fast. Very fast indeed. It easily runs at 544 x 480 at 67 Hz / 67 FPS on the slowest 80386 I could find. Every piece of hardware I tested maintained a steady 75 Hz / 75 FPS without any lag or stutter. However, since the speed scales directly with the framerate, I locked it by default at 67 Hz to preserve the exact pace of the gameplay the engine was designed for. Decades of coding tricks discovered since those early days are woven into the fabric. Even a 386SX running at only 16 MHz with an 8-bit ISA VGA card delivers this smooth performance.</p>
 
@@ -72,7 +72,7 @@
     <li><b>Embedded variables:</b> storing variables directly in the code stream to save critical memory bandwidth.</li>
     <li><b>Parity Flag:</b> heavy use of this nearly forgotten oldie - the last real 8-bit warrior!</li>
     <li><b>The undocumented SALC opcode:</b> replacing conditional branches with logic.</li>
-    <li><b>PIT manipulation:</b> driving the Programmable Interval Timer uppest and downest wildly like a manic yo-yo.</li>
+    <li><b>PIT manipulation:</b> Bending the silicon's own spacetime by cranking the Programmable Interval Timer up and down, up and down until it starts drooling.</li>
     <li><b>CPU halting:</b> completely halting the CPU (HLT) when there is nothing to do. Click. Lights out!</li>
     <li><b>Stack hijacking:</b> using the CPU stack for high-speed bookkeeping of dirty VRAM bytes.</li>
     <li><b>VRAM access optimization:</b> fast alignment detection for optimized word reads and writes to VRAM.</li>
