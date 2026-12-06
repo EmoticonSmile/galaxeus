@@ -144,6 +144,15 @@ img {
     display: block;
 }
 
+
+/* the funfaire */
+.shots.funfaire {
+    float: left;
+    width: clamp(150px, 40%, 220px);
+    margin: 5px clamp(10px, 6vw, 10px) 5px 0;
+}
+
+
 /* dos text: can be used for vars, commands and batches */
 code.dos-txt {
     font-size: 1.25em;
