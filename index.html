@@ -21,11 +21,11 @@
 </div>
 
 <nav class="main-nav">
-  <a href="clips/clips.html">[Clips]</a>
-  <a href="cabinet/cabinet.html">[The&nbsp;Arcade&nbsp;Machine]</a>
   <a href="story/story.html">[The&nbsp;Story]</a>
-  <a href="downloads/downloads.html">[Downloads]</a>
+  <a href="cabinet/cabinet.html">[The&nbsp;Arcade&nbsp;Machine]</a>
   <a href="readme/readme.html">[Readme]</a>
+  <a href="downloads/downloads.html">[Downloads]</a>
+  <a href="clips/clips.html">[Clips]</a>
   <a href="impressum/impressum.html">[Impressum]</a>
 </nav>
 
@@ -44,7 +44,7 @@
 
 <p>Welcome to <b>Galaxeus</b> - an authentic &rsquo;80s DOS and bare-metal arcade shooter written entirely in x86 assembly language. Built specifically for vintage ISA PC hardware, it brings a real arcade-grade experience to machines that are more than four decades old.</p>
 
-<p>Back in the 1980s, arcade machines in malls and fast-food joints were in a league of their own, while home computers usually got simplified, clunky, and often disappointing ports. Over the past few decades, I've worked on this ambitious project to close that gap. Galaxeus is engineered to run smoothly on the slowest vintage 386 hardware. Even a puny 8-bit ISA VGA card is enough to run it at a rock-solid 67 frames per second in a 16-color high-resolution mode. Written in pure assembly, with no frameworks or abstractions, it squeezes every bit of performance out of old hardware to capture that true arcade feel.</p>
+<p>Back in the 1980s, arcade machines in malls and fast-food joints were in a league of their own, while home computers usually got simplified, clunky, and often disappointing ports. Over the years, I've worked on this ambitious project to narrow that gap. Galaxeus is engineered to run smoothly on the slowest vintage 386 hardware. Even a puny 8-bit ISA VGA card is enough to run it at a rock-solid 67 frames per second in a 16-color high-resolution mode. Written in pure assembly, with no frameworks or abstractions, it squeezes every bit of performance out of that aged silicon. This, paired with authentic coin-op presentation, brings the real arcade feel to the old iron.</p>
 
 <figure class="shots">
    <a href="viewer/viewer.html?img=../pics/scr_tele-crt.webp"><img src="pics/scr_tele-crt.webp" alt="In-Game Telemetry"></a>
@@ -53,7 +53,7 @@
 
 <p>As a decadently nerdy bonus, simply having an extra MDA or Hercules card installed automatically activates a dedicated text display for debugging and live in-game telemetry.</p>
 
-<p>Just like a real arcade machine, Galaxeus comes with a good old-fashioned attract mode. If you leave it alone on the title screen, it starts playing short demos to show off the game. And it doesn't just fly around erratically like I drive my car on the autobahn after coding for 12 hours straight. I built a system so it looks like a real human is holding the joystick, pulling off proper maneuvers, last-second dodges, and timed shots. I wanted the cabinet to feel alive when nobody is playing. Basically, it's my own little piece of fake AI. It actually went through a bit of training, playing 65,536 games - nothing like what you might imagine when thinking of real AI models, though. At the end of the day, it's still fake, but it works surprisingly well, and I'm quite proud of it. The whole thing fits into just 140 bytes. &#128527;</p>
+<p>Just like a real arcade machine, Galaxeus comes with a good old-fashioned attract mode. If you leave it alone on the title screen, it starts playing short demos to show off the game. And It doesn't just fly around erratically like I drive on the autobahn after coding for 12 hours straight. I built a system so it looks like a real human is holding the joystick, pulling off proper maneuvers, last-second dodges, and timed shots. I wanted the cabinet to feel alive when nobody is playing. Basically, it's my own little piece of fake AI. It actually went through a bit of training, playing 65536 games - nothing like what you might imagine when thinking of real AI models, though. At the end of the day, it's still fake, but it works surprisingly well, and I'm quite proud of it. The whole thing fits into just 140 bytes. I guess I'm living Sam Altman's wildest dream there. &#128527;</p>
 
 <p>Other hardware-level features include saving high scores to the battery-backed CMOS, direct LPT LED control, Boot ROM support, and a bare-metal Floppy Booter with configuration and disk-cloning options.</p>
 
@@ -64,13 +64,11 @@
 
 <p>Galaxeus comes with everything you need to build an OS-less, solid-state, ROM-based arcade machine with no moving parts, like a hard drive or floppy disk. Building an arcade machine like this was my childhood dream from the very beginning - and that's exactly what I did in the end.</p> 
 
-<p>I wrote my first lines of code back in 1982, and I&rsquo;ve woven countless tricks and ideas picked up along the way directly into Galaxeus. Over the years, I've found modern development's endless layers of abstraction getting increasingly overwhelming and disconnected. Building modern apps feels more like snapping pre-made blocks together rather than engineering something from the ground up. Vibe coding is the final nail in the coffin. As someone who views coding as a true craft, I miss the hands-on joy of understanding a system down to its roots.</p>
+<p>I wrote my first lines of code back in 1982, and I've woven countless tricks and ideas - learned and my own - into the engine. Over the years, I've found the endless layers of abstraction in modern development increasingly overwhelming and disconnected. Building modern apps feels more like snapping pre-made blocks together than engineering something from the ground up. Vibe coding is just the final nail in the coffin. As someone who views coding as a true craft, I miss the hands-on joy of understanding and shaping a system at its roots.</p>
 
-<p>With Galaxeus, I wanted to chop every binary vegetable and blend every digital spice from scratch, right down to the bare metal. The journey was just as much about mastering the quirks of the vintage machines as it was about finishing the game - solving challenges unique to decades-old hardware, challenges that modern technology has long left behind. I can tell you, seeing what you can achieve in pure assembly, with one unconventional trick building on the next, really puts the enormous bloat of modern software into perspective.</p>
+<p>With Galaxeus, I wanted to chop every binary vegetable and blend every digital spice from scratch, right down to the bare metal. The journey was just as much about mastering the quirks of the vintage machines as it was about finishing the game - solving challenges unique to decades-old hardware, hurdles that modern technology has long left behind, and today's coders may have never even heard of. I can tell you, seeing what you can achieve in pure assembly, with one unconventional trick building on the next, really puts the enormous bloat of modern software into perspective.</p>
 
-<br>
-
-<p>The origin of this project goes all the way back to my childhood. When I was eleven years old in 1981, I saw my very first real arcade machine inside a showman's caravan at a local funfair, and I was instantly hooked. It was a bit like my own Harry Potter moment, stumbling into a hidden, magical world, even though I didn't have a clue how any of it worked back then.</p>
+<p>The origin of this project actually goes all the way back to my childhood. When I was eleven years old in 1981, I saw my very first real arcade machine inside a showman's caravan at a local funfair, and I was instantly hooked. It was a bit like my own Harry Potter moment, stumbling into a hidden, magical world, even though I didn't have a clue how any of it worked back then.</p>
 
 <figure class="shots">
     <a href="viewer/viewer.html?img=../pics/galaxian-crt.webp"><img src="pics/galaxian-crt.webp" alt="Namco Galaxian"></a>
@@ -81,9 +79,11 @@
 
 <p>So Galaxeus is my nostalgic reminder of why so many of us fell in love with computing in the first place. Every single byte serves a purpose, every wire has a story, and the magic is still very real.</p>
 
-<p>Unfortunately, Galaxeus doesn't run quite as smoothly in DOSBox (or other emulators) as it does on real hardware. This is due to a fundamental architectural limitation in how DOSBox and DOSBox-X handle audio and video: they tie video frames and audio data together in tightly coupled chunks. As a result, audio can stutter whenever the emulated frame rate exceeds the monitor's actual refresh rate. The Readme provides some tips on how to mitigate this.</p>
+<p><b>A Quick Note on Emulators</b></p>
 
-<p>86Box handles things better, but still can't quite match real hardware. Ultimately, I highly recommend running Galaxeus on a real machine. I promise, the smoothness, crispness, and authentic arcade feel will amaze you!</p>
+<p>Galaxeus operates right at the hardware's edge and doesn't run quite as smoothly in DOSBox (or other emulators) as it does on real hardware. This is due to a fundamental architectural limitation in how DOSBox and DOSBox-X handle audio and video: they tie video frames and audio data together in tightly coupled chunks. As a result, audio can stutter whenever the emulated frame rate exceeds the monitor's actual refresh rate. The Readme provides some tips on how to mitigate this.</p>
+
+<p>86Box handles things better, but still can't quite match real hardware. Ultimately, I highly recommend running Galaxeus on a real machine. I promise the smoothness, crispness, and authentic arcade feel will amaze you!</p>
 
 <p><b>Controls: Galaxeus uses standard MAME keys to insert coins and start a 1- or 2-player game.</b></p> 
 
