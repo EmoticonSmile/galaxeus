@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+ <html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxeus - The Story</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+<!-- Canvas for the stars -->
+<canvas id="star-bg"></canvas>
+
+<!-- Page content -->
+<div class="content">
+
+<div class="header-style-sub">    
+<img src="story-crt.webp" alt="The story">
+</div>
+
+<a href="../index.html" class="back-button">back</a>
+
+<a href="../viewer/viewer.html?img=../pics/funfaire-crt.webp"><img src="../pics/funfaire-crt.webp" alt="Funfaire mosaic" class="story-funfaire"></a>
+
+<p>It was the countryside in autumn 1982. By six o'clock the light was gone, the footpaths were wet with rain, and the streets reflected the lamplight. Jackets hung damp in the wardrobe, and well-worn boots stood on the doormat. TVs made the windows flicker blue in the evening. And everything was slower. That's when it all started.</p>
+
+<p>Nothing much ever happened in our little village, until a small machine arrived in the kid's bedroom - connected to an old black-and-white TV from a mail-order catalogue with a cheap coax cable. When we switched it on, the picture rolled until it stopped, and then the cursor sat there like a door to another world being half open. The cassette keys clicked. The tape hissed. We watched the loading bars on the screen, heads together, warm sweaters smelling of autumn and rain. Tension rose. Then came letters. Then grainy pictures. Then a kind of beepy music. A spaceship moved through the sky with the tap of your fingertips. Monsters chasing you, and you chasing monsters. Stars fell through the dark, sparkeling at your will, obeying your own binary spells.</p>
+
+<p>Nobody knew a new era was coming. It just arrived like a weather front, inside catalogues and carried home in cardboard boxes. Suddenly it was all around. We were still supposed to do our homework, and school still started early, but the evenings became longer inside that little television glow. The world was becoming smaller and bigger at the same time, expanding right there on our bedroom desk.</p>
+
+<p>I learned the patience of cassette tapes and the prayer of <code>LOAD ""</code>. I learned that counting starts from zero, and that trial and error is the best way to understand something. I typed in what the computer magazines printed and learned by how more gifted fellows practiced their craft. There was a real closeness to it: your ear pressed against the case, listening to the tape drive spin, feeling the machine getting warm under your hands, and the static aura of the TV's glass screen almost touching your nose. These November evenings stayed with me throughout my life: that first brightness, and the way a small screen could make a little room feel like open space.</p>
+
+<p>Copied tapes went from hand to hand as forbidden treasures. Those fortunate enough to have wealthier parents or generous grandparents even had floppy disk drives, which most of us looked upon with envy. Still, the mighty arcade machines in the greasy German fries joints (Pommesbuden) always played in a league of their own. At home, we only got pale imitations, clumsy downgrades that never came close to the real thing.</p>
+
+<p>So I always wondered: If you just tried hard enough, if you pushed the machine to its absolute limit, couldn't you achieve that arcade perfection right there on your own desk?</p>
+
+<p><b>Galaxeus</b> grew out of exactly that feeling. I wanted absolute control: the fluid motion, the clean shot - and I wanted to understand the machine from its roots. I wanted to push the hardware we had back then to its limits, and build something that could have felt at home in that era. Assembly was the only way to go: direct, at the lowest level, and optimized with borderline-OCD attention to detail. Every single line of code is so close to the hardware that you can almost feel its heartbeat.</p> 
+
+<p>I am incredibly happy with the result: the entire executable is only 55.1 KB, and it is fast. Very fast indeed. It easily runs at 544 x 480 at 67 Hz / 67 FPS on the slowest 80386 I could find. Every piece of hardware I tested maintained a steady 75 Hz / 75 FPS without any lag or stutter. However, since the speed scales directly with the framerate, I locked it by default at 67 Hz to preserve the exact pace of the gameplay the engine was designed for. Decades of coding tricks discovered since those early days are woven into the fabric. Even a 386SX running at only 16 MHz with an 8-bit ISA VGA card delivers this smooth performance.</p>
+
+<p>The gameplay is simple: guide the ship with the cursor keys, fire wisely and sparingly, and write your initials into the high score table. Enjoy the &rsquo;80s feeling I have tried to recreate with all my heart.</p>
+
+<p>Your thoughts and comments are always welcome, so please feel free to reach out by email:
+<a href="#mail"
+   onclick="this.href='mai'+'lto:'+'pling.core'+'@'+'gmx.de'; return true;"
+   style="text-decoration: none; unicode-bidi: bidi-override; direction: rtl;">ed.xmg@eroc.gnilp</a>
+</p>
+
+<br>
+<h3 class="section-title">---- THE CODE ----</h3>
+
+<p>No high-level programming language was used for Galaxeus, nor for the tools around it. Everything is written in assembly, even the custom meta-tools that generate include files from ASCII graphics and convert binary sound samples into raw definition sequences that can be fed directly to the assembler.</p>
+
+<p>The assembler is the notorious MASM, as NASM was not around in the early 90s when this project was started. I tried using AI to convert the MASM code to modern NASM. Oh my... no way. It cannot be converted automatically; it has to be done by hand - and there aren't even any macros involved. At this point, I'm pretty sure MASM is our last line of defense against a full AI takeover. Just ask Claude - I'm pretty sure I gave him digital depression.</p>
+
+<p>In the end, I spent four months commenting the code in a professional manner. Of course, it already had plenty of comments, but they were written in a private gibberish mix of German and English that I definitely didn't want to publish. And let's be honest, you have to comment assembly like nothing else. Without it, looking back at code you spent weeks wrestling with a decade ago feels like trying to decipher alien technology from the Roswell UFO.</p>
+
+<p>But documentation is hard work, so a few years ago I discovered something: if you sneak jokes into the comments, the repetitive work actually becomes fun. You're not writing a reference manual anymore. You're writing a comedy. You actually get hooked, constantly looking for spots to drop a good, crude joke buried in the logic. Take this one, for example:</p>
+<pre><code>; No branches, no pipeline flushes
+; - shit flows so clean through the
+; CPU's plumbing you can hear it whistle.
+</code></pre>
+<p>If you find this funny, go check out the source code. If you don't, you're probably better off just playing the game, haha!</p>
+
+<p>Getting this level of performance out of an old uncached 386SX required bypassing the standard BIOS functions and ignoring most academic assembly textbook fluff. I used some rather quirky and aggressive programming techniques like:</p>
+
+<ul>
+    <li><b>Extensive Self-Modifying Code (SMC):</b> eliminating slow branches and minimizing the binary size.</li>
+    <li><b>Opcode misalignment:</b> jumping directly into the middle of instructions for dual-purpose execution.</li>
+    <li><b>Embedded variables:</b> storing variables directly in the code stream to save critical memory bandwidth.</li>
+    <li><b>Parity Flag:</b> heavy use of this nearly forgotten oldie - the last real 8-bit warrior!</li>
+    <li><b>The undocumented SALC opcode:</b> replacing conditional branches with logic.</li>
+    <li><b>PIT manipulation:</b> Bending the silicon's own spacetime by cranking the Programmable Interval Timer up and down, up and down until it starts drooling.</li>
+    <li><b>CPU halting:</b> completely halting the CPU (HLT) when there is nothing to do. Click. Lights out!</li>
+    <li><b>Stack hijacking:</b> using the CPU stack for high-speed bookkeeping of dirty VRAM bytes.</li>
+    <li><b>VRAM access optimization:</b> fast alignment detection for optimized word reads and writes to VRAM.</li>
+    <li><b>Custom VGA mode:</b> dropping low-resolution Mode X and customizing the high-resolution 640x480 planar mode for two pages with 16 colors at chwispy 544x480 and slurpee 67 Hz.</li>
+</ul>
+
+<p>As mentioned, the entire monolithic binary is currently only 55.1 KB. This includes all game logic, graphics, and full 11 kHz 8-bit digital audio samples for the Sound Blaster. If you drop the sample data, the game engine alone is just 12.5 KB (not much more than the text on this page).</p>
+
+<p>For the sound, I completely opted out of FM synthesis, as I've always found its distinctive tone slightly weird, and somehow a bit cheap. I could have saved tons of memory with FM, but in my opinion, samples were the only way to bring that authentic, high-energy arcade vibe!</p>
+
+<p>Just know Galaxeus was the absolute best I could do when it comes to Real Mode Assembly. I couldn't have done it any better in a thousand lifetimes.</p>
+
+
+<p>Greetings from Germany - December 1, 2026<br>
+<br>
+Stephan Riediger (Pling)</p>
+
+<a href="../index.html" class="back-button left">back</a>
+
+</div>
+
+<script src="../js/stars.js"></script>
+
+</body>
+</html>
