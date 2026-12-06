@@ -22,7 +22,7 @@
 
 <a href="../index.html" class="back-button">back</a>
 
-<p>The real <b>Galaxeus</b> arcade machine was built by ripping apart a perfectly good Arcade1Up cabinet and replacing its stock gameboard with a genuine vintage ISA-based 386SX system, complete with an 8-bit VGA graphics card, an 8-bit Sound Blaster card, and an MDA card. I would call it a huge upgrade, while sane people, well... might disagree a bit on that, but a man's got to do what a man's got to do. Plus, I could never bring myself to tear apart a genuine vintage cabinet.</p>
+<p>The real <b>Galaxeus</b> arcade machine was built by ripping apart a perfectly good Arcade1Up cabinet and replacing its stock gameboard with a genuine vintage ISA-based 386SX system, complete with an 8-bit VGA graphics card, an 8-bit Sound Blaster card, and an MDA card. I would call it a huge upgrade, while sane people, well... might disagree a bit on that, but a man's got to do what a man's got to do. I could never bring myself to tear apart a genuine vintage cabinet. It felt much easier to sacrifice a modern one for the greater good.</p>
 
 <figure class="shots">
     <a href="../viewer/viewer.html?img=../pics/the_cabinet.webp"><img src="../pics/the_cabinet.webp" alt="The Cabinet"></a>
@@ -60,7 +60,7 @@
 
 <p>You won't see something like this on many machines: the system also features a dedicated secondary monitor driven by an MDA (Monochrome Display Adapter) card. Mounted on a swivel arm, this monitor folds out from the rear of the cabinet whenever needed - or, let's be honest, just to show off. It provides a live diagnostic view into the game's internal workings, displaying real-time telemetry and debugging data such as memory addresses, internal game counters, CPU performance, and other runtime metrics. This makes it possible to observe what is happening inside the game while it runs - an unconventional feature offering a nerdy glimpse under the hood. And it works under real DOS and the emulators too, not just on bare metal.</p>
 
-<p>The MDA display is a 15 kHz-capable NEC MultiSync LCD1970NXp, driven through an externally powered 5V MDA-to-VGA signal converter. Unlike standard TFT monitors that cut off below 31 kHz, this is one of the rare flat panels known in the retro community - and documented on dedicated 15 kHz compatibility lists online - for natively syncing down to MDA's 18.432 kHz (50 Hz vertical). As a result, it renders the system's original monochrome output directly without needing a scan-rate or frequency converter.</p>
+<p>The MDA display is a 15 kHz-capable NEC MultiSync LCD1970NXp, driven through a simple, externally powered 5V MDA-to-VGA semi-passive signal adapter. Active scan-rate converters are bulky, expensive, and add extra clutter, so I bypassed them entirely. Unlike standard TFT monitors that cut off below 31 kHz, this NEC is one of the rare flat panels known in the retro community for natively syncing down to MDA's 18.432 kHz (50 Hz vertical). As a result, it renders the system's original monochrome output directly without any frequency conversion.</p>
 
 <p>The build is a completely self-contained arcade machine powered by authentic late-1980s 386 hardware, with zero moving storage media. Replacing the TFT panels with genuine CRTs would have made this exact setup buildable back in the 80s - for roughly twice the price of an original arcade machine back then! If that's not something, I don't know what is - though in those days, you could have always just scavenged your dad's PC while he was away on a business trip. Just saying.</p>
 
