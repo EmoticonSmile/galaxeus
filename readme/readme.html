@@ -269,10 +269,9 @@ vsyncrate = 60
 
 <h4>HARDWARE LIMITATIONS:</h4>
 
-<p>How high you can go depends on your VGA card's VRAM speed, CRT Controller, and DAC. However, all VGA cards I tested reached at least 75 Hz before showing problems. Tests show that one can expect the majority of cards to reach 78 Hz.</p>
-<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA pushed a solid 89 Hz / 89 FPS on CRT on my slow 80386SX test bench - completely free of stutter or visual distortion. Delivering that level of performance on a 386SX is extraordinary:</p>
+<p>How high you can go depends on your VGA card's VRAM speed, CRT controller, and DAC. However, all VGA cards I tested reached at least 75 Hz before showing problems. Based on my tests, you can expect most cards to reach around 78 Hz.</p>
 
-<p><i>Nobody has ever seen anything like this VGA card. 89 FPS. Tremendous FPS. The best FPS. Some say we might call it the Trump Card. Nobody knows more about 386SX performance than this guy. Nobody. And that card? Beautiful card. Absolutely beautiful.</i></p>
+<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA managed a rock-solid 89 Hz / 89 FPS on a CRT, running on my slow 80386SX test bench - completely free of stutter or visual distortion. Pushing the display refresh rate that high while maintaining a constant frame rate is quite extraordinary for an ISA VGA card, especially when you consider that it's running on a cut-down 386SX with its limited 16-bit data bus!</p>
 
 <p>Nevertheless, all TFTs I've tested were incapable of interpreting a V-sync faster than 75 Hz. Therefore, I recommend trying to max out the settings only on modern multisync CRTs.</p>
 
