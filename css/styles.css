@@ -102,6 +102,16 @@ img {
     margin-top: 32px;
 }
 
+.main-screenshots img {
+    width: 360px;       /* fallback for older browsers */
+    width: 45%;
+    max-width: 360px;
+    min-width: 280px;
+    height: auto;
+    margin: 15px 10px;
+    opacity: 0.85;
+}
+
 /* standard style for screenshots and pictures */
 .shots {
     float: right;
