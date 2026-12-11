@@ -3,6 +3,8 @@
 /* black background */
 body {
     font-family: sans-serif;
+  /*   font-size: 1.125rem; */
+    line-height: 1.15;
     margin: 20px;
     padding: 0;
     background-color: #000000;
