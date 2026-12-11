@@ -40,6 +40,8 @@
     </a>
 </div>
 
+<p>&nbsp</p>
+
 <p>Welcome to <b>Galaxeus</b> - an authentic &rsquo;80s DOS and bare-metal arcade shooter written entirely in x86 assembly language. Built specifically for vintage ISA PC hardware, it brings a real arcade-grade experience to machines that are more than four decades old.</p>
 
 <p>Back in the 1980s, arcade machines in malls and fast-food joints were in a league of their own, while home computers usually got simplified, clunky, and often disappointing ports. Over the years, I've worked on this ambitious project to narrow that gap. Galaxeus is engineered to run smoothly on the slowest vintage 386 hardware. Even a puny 8-bit ISA VGA card is enough to run it at a rock-solid 67 frames per second in a 16-color high-resolution mode. Written in pure assembly, with no frameworks or abstractions, it squeezes every bit of performance out of that aged silicon. This, paired with authentic coin-op presentation, brings the real arcade feel to the old iron.</p>
@@ -62,10 +64,11 @@
 
 <p>Galaxeus comes with everything you need to build an OS-less, solid-state, ROM-based arcade machine with no moving parts, like a hard drive or floppy disk. Building an arcade machine like this was my childhood dream from the very beginning - and that's exactly what I did in the end.</p> 
 
-<p>I wrote my first lines of code back in 1982, and I've woven countless tricks and ideas - learned and my very own - into the engine. Over the years, I've found the endless layers of abstraction in modern development increasingly overwhelming and disconnected. Building modern apps feels more like snapping pre-made blocks together than engineering something from the ground up. Vibe coding is just the final nail in the coffin. As someone who views coding as a true craft, I miss the hands-on joy of understanding and shaping a system at its roots.</p>
+<p>I wrote my first lines of code back in 1982, and every trick I picked up or invented along the way went into the engine. Over the years, I've found the endless layers of abstraction in modern development increasingly overwhelming and disconnected. Building modern apps feels more like snapping pre-made blocks together than engineering something from the ground up.  Vibe coding is just the final nail in the coffin. You build fast in a place you used to live. Now you're only a visitor. As someone who views coding as a true craft, I need the joy of understanding and shaping a system at its roots.</p>
 
 <p>With Galaxeus, I wanted to chop every binary vegetable and blend every digital spice from scratch, right down to the bare metal. The journey was just as much about mastering the quirks of the vintage machines as it was about finishing the game - solving challenges unique to decades-old hardware, hurdles that modern technology has long left behind, and today's coders may have never even heard of. I can tell you, seeing what you can achieve in pure assembly, with one unconventional trick building on the next, really puts the enormous bloat of modern software into perspective.</p>
 
+<p>&nbsp</p>
 
 <a href="viewer/viewer.html?img=../pics/funfaire-crt.png"><img src="pics/funfaire-crt.png" alt="The Funfaire" class="shots funfaire"></a>
 
@@ -80,6 +83,8 @@
 
 <p>So Galaxeus is my nostalgic reminder of why so many of us fell in love with computing in the first place. Every single byte serves a purpose, every wire has a story, and the magic is still very real.</p>
 
+<p>&nbsp</p>
+
 <p><b>A Quick Note on Emulators</b></p>
 
 <p>Galaxeus operates right at the hardware's edge and doesn't run quite as smoothly in DOSBox (or other emulators) as it does on real hardware. This is due to a fundamental architectural limitation in how DOSBox and DOSBox-X handle audio and video: they tie video frames and audio data together in tightly coupled chunks. As a result, audio can stutter whenever the emulated frame rate exceeds the monitor's actual refresh rate. The Readme provides some tips on how to mitigate this.</p>
@@ -88,7 +93,7 @@
 
 <p>Over the years, I've found quite a few bugs in different emulators and reported them - some were fixed, others are still open. But when it comes to finding and fixing bugs, nobody comes close to Miran Grča (OBattler) from 86Box! The man works at a supernatural speed, and I'm very grateful for all the work he puts into 86Box.</p>
 
-<p><b>Controls: Galaxeus uses standard MAME keys to insert coins and start a 1- or 2-player game.</b></p> 
+<p style="margin-top: 3em;"><b>Controls: Galaxeus uses standard MAME keys to insert coins and start a 1- or 2-player game.</b></p> 
 
 <table style="width: 100%; max-width: 480px;">
     <thead>
