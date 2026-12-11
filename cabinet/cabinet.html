@@ -24,12 +24,16 @@
 
 <p>The real <b>Galaxeus</b> arcade machine was built by ripping apart a perfectly good Arcade1Up cabinet and replacing its stock gameboard with a genuine vintage ISA-based 386SX system, complete with an 8-bit VGA graphics card, an 8-bit Sound Blaster card, and an MDA card. I would call it a huge upgrade, while sane people, well... might disagree a bit on that, but a man's got to do what a man's got to do. I could never bring myself to tear apart a genuine vintage cabinet. It felt much easier to sacrifice a modern one for the greater good.</p>
 
+<p>&nbsp;</p>
+
 <figure class="shots">
     <a href="../viewer/viewer.html?img=../pics/the_cabinet.png"><img src="../pics/the_cabinet.png" alt="The Cabinet"></a>
     <figcaption>Front of the Cabinet</figcaption>
 </figure>
 
 <p>The game is stored on a 64 KB ROM sitting on an ISA network card, or in this case, a custom ROM booter card I built back in the summer of 2000. The code is mapped directly into the PC's address space, taking over right after the POST (Power-On Self-Test). I didn't want any hard drives, floppy drives, or other moving storage media. Just solid-state chips, like a real arcade board.</p>
+
+<p>&nbsp;</p>
 
 <figure class="shots left card">
    <a href="../viewer/viewer.html?img=../pics/isa_card-crt.png"><img src="../pics/isa_card-crt.png" alt="The 8-bit ISA Card"></a>
@@ -39,12 +43,15 @@
     </figcaption>
 </figure>
 
+
 <p>Back in the 90s, I learned how to make ISA cards from a friendly fellow in the electronics lab at the university's biology department. He was always up for a chat, and had a real talent for finding simple solutions to complicated problems. I designed the PCB layout in EAGLE for DOS, printed the exposure masks onto transparent film with a laser printer, and took them to the little electronics shop around the corner to have the boards etched and cut. The man behind the counter was sometimes in the mood for a chat, too.</p>
 <p>Both the lab and the shop are long gone now. Not to sound too bitter, but having lived in both eras, you may realize just how much things have changed: back then, getting things done meant actually connecting with other humans. Today, you can send your Gerber files off to China and get 50 perfect boards delivered to your door like a pizza. In this hyper-connected world, we're actually less connected. Nowadays, some people could easily get by for an entire year without speaking a single word to anyone, like a weird kind of hobby Trappist.</p>
 
 <p>For the controls in the early versions, I cracked open a PC keyboard and soldered micro JST connectors directly to the bare key contacts to hook up the joysticks and buttons. Yes, it was barbaric, and no, I don't regret a single solder joint. Later on, I became a bit more of a man of culture: I stripped out the keyboard's controller chip, identified the required pins, and mounted them onto a stripboard where I wired up the JST connectors - <i>noice!</i></p>
 
 <p>The buttons feature integrated LEDs illuminated directly via the PC's parallel port. Once the ship's missile is locked and loaded, the fire button lights up red. The cabinet also features a genuine coin mechanism that accepts 10-cent coins, turning the whole machine into a potential office coffee fund. Because the high score and the player's three-letter initials are stored directly in the motherboard's battery-backed CMOS memory, the glory will survive power cycles for years, at least as long as the battery remains functional, making the hunt for the top spot much more compelling.</p>
+
+<p>&nbsp;</p>
 
 <figure class="shots">
    <a href="../viewer/viewer.html?img=../pics/cabinet_inside_txt.png"><img src="../pics/cabinet_inside_txt.png" alt="Inside The Cabinet"></a>
@@ -53,17 +60,18 @@
 
 <p>I also had to add a video controller for the original Arcade1Up display, allowing it to connect directly to the VGA card. Initially, I considered installing a genuine CRT monitor, but the cabinet turned out to be too small to properly accommodate a 19"&nbsp;tube. CRT monitors also generate considerable heat and involve potentially dangerous high voltages. Because I didn't want to take any unnecessary risks - particularly the possibility of fire or electric shock - I decided to keep the original display in place. Looks pretty clean and tidy inside the cabinet, right? Super easy to pull off, too - only took two weekends of sawing, splinters, swearing, and back pain. Initially, it was basically Schrödinger's wiring in there: every cable was simultaneously connected and disconnected until you opened the back panel, and it only ever failed once the last screw was in. After a minor exorcism, I finally got it into a rock-stable state. Just a regular weekend project - you've got to love it or leave it.</p>
 
+<p>&nbsp;</p>
 
 <figure class="shots">
    <a href="../viewer/viewer.html?img=../pics/sidearm-crt.png"><img src="../pics/sidearm-crt.png" alt="The MDA Display"></a>
    <figcaption>The MDA sidearm swung forward</figcaption>
 </figure>
 
-<p>You won't see something like this on many machines: the system also features a dedicated secondary monitor driven by an MDA (Monochrome Display Adapter) card. Mounted on a swivel arm, this monitor folds out from the rear of the cabinet whenever needed - or, let's be honest, just to show off. It provides a live diagnostic view into the game's internal workings, displaying real-time telemetry and debugging data such as memory addresses, internal game counters, CPU performance, and other runtime metrics. This makes it possible to observe what is happening inside the game while it runs - an unconventional feature offering a nerdy glimpse under the hood. And it works under real DOS and the emulators too, not just on bare metal.</p>
+<p>The system also features a dedicated secondary monitor driven by an MDA (Monochrome Display Adapter) or Hercules card. Mounted on a swivel arm, it folds out from the rear of the cabinet whenever needed, or, let's be honest, just to show off. You won't see something like this on many machines, I guess. It gives a live, nerdy glimpse under the hood while the game runs, showing real-time telemetry and debugging data like memory addresses, internal game counters, and CPU load. And it works under real DOS and emulators too, not just when booting straight from bare metal.</p>
 
 <p>The MDA display is a 15 kHz-capable NEC MultiSync LCD1970NXp, driven through a simple, externally powered 5V MDA-to-VGA semi-passive signal adapter. Active scan-rate converters are bulky, expensive, and add extra clutter, so I bypassed them entirely. Unlike standard TFT monitors that cut off below 31 kHz, this NEC is one of the rare flat panels known in the retro community for natively syncing down to MDA's 18.432 kHz (50 Hz vertical). As a result, it renders the system's original monochrome output directly without any frequency conversion.</p>
 
-<p>The build is a completely self-contained arcade machine powered by authentic late-1980s 386 hardware, with zero moving storage media. Replacing the TFT panels with genuine CRTs would have made this exact setup buildable back in the 80s - for roughly twice the price of an original arcade machine back then! If that's not something, I don't know what is - though in those days, you could have always just scavenged your dad's PC while he was away on a business trip. Just saying.</p>
+<p>The build is a completely self-contained arcade machine powered by authentic late-1980s 386 hardware, with zero moving storage media. Replacing the TFT panels with genuine CRTs would have made this exact setup buildable back in the 80s, though I have to admit it would have cost roughly twice as much as an original arcade machine back then. Then again, in those days you were better off just using your dad's PC intact while he was away on a business trip instead of scavenging it for parts. Just saying.</p>
 
 <a href="../index.html" class="back-button left">&nbsp;&nbsp;back</a>
 
