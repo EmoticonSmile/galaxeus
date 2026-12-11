@@ -134,7 +134,7 @@ img {
     margin-top: 10px;
 }
 
-.story-funfaire {
+.story-funfair {
     display: block;
     width: 240px;
     max-width: 100%;
@@ -159,8 +159,8 @@ img {
     display: block;
 }
 
-/* the funfaire picture: floats left with its own size and spacing */
-.shots.funfaire {
+/* the funfair picture: floats left with its own size and spacing */
+.shots.funfair {
     float: left;
     width: 220px;      /* fallback for older browsers */
     width: 40%;
