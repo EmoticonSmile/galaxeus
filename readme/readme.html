@@ -34,9 +34,9 @@
 
 <br>
 
-<p>As your doctor I strongly recommend taking a moment to read this; it will show you all available options and may offer some guidance should you encounter any difficulties. Some of the options may have side effects, most of them non-deadly.</p>
+<p>As your mental health advisor, I strongly recommend taking a moment to read this; it will show you all available options and may offer some guidance should you encounter any difficulties. Some of the options may have side effects, most of them non-deadly.</p>
 
-<p>Actually, I don't care, but the law requires that you be informed. More or less.</p>
+<p>Maybe the law requires that you be informed. More or less. I don't know. It's strange times we're living in.</p>
 
 <p>There is no setup required. Instead, it's absurdly easy: just run <code class="dos-txt">GALAXEUS.COM</code> at the DOS prompt, and it is ready to play.</p>
 
@@ -49,7 +49,7 @@
     <figcaption>The Service Screen</figcaption>
 </figure>
 
-<p>For convenience, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading. I heard, there are some good books available in Braille.</p>
+<p>For convenience, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading. I heard there are some good books available in Braille.</p>
 
 <p>But if you just woke up from a 30-year nap and don't know what the hell I'm talking about - don't panic, I'll list the keys below.</p>
 
@@ -110,7 +110,7 @@
 </ul>
 
 
-<p>All Sound Blaster and compatible cards are supported, including the very first Sound Blaster 1.0.</p>
+<p>All Sound Blaster and compatible cards are supported, including the original Sound Blaster 1.0.</p>
 
 <p>Please ensure that the <code class="dos-txt">BLASTER</code> environment variable is set in your <code class="dos-txt">AUTOEXEC.BAT</code> to enable sound. If you encounter silence, check this setting.
 For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h, and DMA channel 1, simply add this line:</p>
@@ -125,16 +125,16 @@ For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h,
    <li><code>GALAXEUS.COM A220 I5 D1</code></li>
 </ul>
 
-<p>These settings will be used regardless of whether a <code class="dos-txt">BLASTER</code> environment variable is present or not. Any settings provided on the command line override the values defined via <code class="dos-txt">BLASTER</code>, though.</p>
+<p>These settings will be used regardless of whether a <code class="dos-txt">BLASTER</code> environment variable is present. Any settings provided on the command line override the values defined via <code class="dos-txt">BLASTER</code>, though.</p>
 
-<p>Galaxeus automatically detects the presence of an optional MDA card and will then send game telemetry and debug data to the text display. This is a unique feature with a certain coolness factor, and I highly recommend giving it a try.</p> 
+<p>Galaxeus automatically detects the presence of an optional MDA card and will then send game telemetry and debug data to the text display. It's a pretty cool and unique feature, and I highly recommend giving it a try.</p> 
 
 <br>
 <br>
 
 <h3 class="section-title">*** LEDs ***</h3>
 
-<p>If LPT ports are found, Galaxeus will assume that there are LEDs connected to the <strong>highest port</strong> and set them accordingly:</p> 
+<p>If parallel ports are found, Galaxeus will assume that there are Blinkenlights connected to the <strong>highest port</strong> and set them accordingly:</p> 
 
 <figure class="shots">
     <a href="../viewer/viewer.html?img=../pics/leds-crt.png"><img src="../pics/leds-crt.png" alt="Illuminated Buttons"></a>
@@ -163,7 +163,7 @@ Visual pinout of the PC's female LPT Backplate
 </pre>
 
 <p>
-<em>Warning:</em> Be careful when fiddling around with LEDs on the LPT port, as these ports and pins do not tolerate short circuits and can burn out instantly. Avoid using onboard ports; it is much safer to use cheap add-on cards. While some sources claim that certain ports cannot provide enough current to directly light up LEDs, testing across dozens of cards has shown that every single one was capable of providing the necessary current for modern LEDs.
+<em>Warning:</em> Be careful when fiddling around with LEDs on the parallel ports, as shorting the pins can burn out the unprotected chips instantly. Avoid using onboard ports, you're much safer with cheap add-on cards. While some sources claim that certain ports cannot provide enough current to drive LEDs directly, testing across dozens of cards has shown that every single one was capable of providing enough current for this off-label use with modern LEDs.
 </p>
 
 <br>
