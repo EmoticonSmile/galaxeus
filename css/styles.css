@@ -50,8 +50,7 @@ img {
 }
 
 /* Subpage headers */
-.header-style-sub {
-	text-align: center;
+.header-style.sub {
 	/* padding: top right bottom left */
 	padding: 48px 0px 16px 0px;
 }
@@ -144,20 +143,13 @@ img {
 	min-width: 260px;	/* prevents horizontal overflow on very narrow phones */
 	/* margin: top right bottom left */
 	margin: 15px 10px 15px 10px;
-	opacity: 0.85;
+	/* opacity: 0.85; */
 }
 
 .main-screenshots img {
 	width: 100%;
 	height: auto;
 	display: block;
-}
-
-.main-screenshots figcaption,
-.shots figcaption {
-	font-size: 0.85em;
-	color: #aaaaaa;
-	margin-top: 10px;
 }
 
 /* standard style for screenshots and pictures */
@@ -170,14 +162,24 @@ img {
 	/* margin: top right bottom left */
 	margin: 10px 0px 25px 20px;
 	text-align: center;
-	opacity: 0.85;
+	/* opacity: 0.85; */
 }
 
+/* removes the small gap below the image */
 .shots img {
 	width: 100%;
+	height: auto;
+	display: block;
 }
 
-.story-funfair {
+.main-screenshots figcaption,
+.shots figcaption {
+	font-size: 0.85em;
+	color: #aaaaaa;
+	margin-top: 10px;
+}
+
+.header-round {
 	display: block;
 	width: 240px;
 	max-width: 100%;
@@ -189,24 +191,13 @@ img {
 }
 
 /* the ISA card figure: floats left with its own size and spacing */
-.shots.left.card {
+.shots.isa-card {
 	float: left;
 	width: 180px;		/* fallback for older browsers */
 	width: 20%;
 	max-width: 180px;
 	min-width: 150px;
-	/* margin: top right bottom left */
 	margin: 10px 25px 15px 0px;
-}
-
-.shots.cabinet img {
-	/* border-radius: top-left top-right bottom-right bottom-left */
-	border-radius: 16px 16px 16px 16px;
-}
-
-/* removes the small gap below the image */
-.shots.card.left img {
-	display: block;
 }
 
 /* the funfair picture: floats left with its own size and spacing */
@@ -219,6 +210,12 @@ img {
 	/* margin: top right bottom left */
 	margin: 5px 10px 5px 0px;
 }
+
+.shots.right img {
+	/* border-radius: top-left top-right bottom-right bottom-left */
+	border-radius: 16px 16px 16px 16px;
+}
+
 
 /* dos text: can be used for vars, commands and batches */
 code.dos-txt {
