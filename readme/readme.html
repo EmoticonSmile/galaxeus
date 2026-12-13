@@ -34,11 +34,11 @@
 
 <br>
 
-<p>As your mental health advisor, I strongly recommend taking a moment to read this; it will show you all available options and may offer some guidance should you encounter any difficulties. Some of the options may have side effects, most of them non-deadly.</p>
+<p>I strongly recommend taking a moment to read this; it will show you all available options and may offer some guidance should you encounter any difficulties. Some of the tuning parameters may have side effects, but most of them are non-deadly. &#x1F60F;</p>
 
-<p>Maybe the law requires that you be informed. More or less. I don't know. It's strange times we're living in.</p>
+<p>No special setup is required. Just run <code class="dos-txt">GALAXEUS.COM</code> at the DOS prompt, and it is ready to play.</p>
 
-<p>There is no setup required. Instead, it's absurdly easy: just run <code class="dos-txt">GALAXEUS.COM</code> at the DOS prompt, and it is ready to play.</p>
+<p>Galaxeus reads the sound card configuration from the DOS <code class="dos-txt">BLASTER</code> variable. You can also set or override the Sound Blaster settings via the command line, which I'll explain further down. Most systems will already have this variable set accordingly anyway.</p>
 
 <br>
 
@@ -51,10 +51,15 @@
 
 <p>For convenience, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading. I heard there are some good books available in Braille.</p>
 
-<p>But if you just woke up from a 30-year nap and don't know what the hell I'm talking about - don't panic, I'll list the keys below.</p>
+<p>If you don't know MAME, apply the first rule of the Hitchhiker's Guide: don't panic - I'll list the arcade controls a little further down.</p>
 
-<p>You can reset the persitent high score by pressing F1. There is a built-in service screen for display calibration, which you can access by pressing F2. It disables border clipping and fills the border with a checkerboard pattern, allowing your monitor's auto-adjust feature to center the image properly. Both service functions work only on the main title screen; they are not available during active gameplay or attract mode.</p>
+<p>You can reset the persistent high score by pressing F1, and there is a built-in service screen for display calibration, which you can access by pressing F2. It disables border clipping and fills the border with a checkerboard pattern at 640 x 480, allowing your monitor's auto-adjust feature to calibrate the internal timings and center the image properly without pixel distortion. As a result, when you leave the calibration screen and border clipping is reactivated, the uncommon resolution of 544 x 480 will be crystal clear on your fooled display without any horizontal stretching.</p>
 
+<p>Both service functions only work on the main title screen; they are not available during active gameplay or attract mode.</p>
+
+<br>
+
+<p>Galaxeus arcade controls:</p>
 
 <table style="width: 100%; max-width: 420px;">
     <thead>
@@ -75,7 +80,7 @@
 
 <br>
 
-<p>Galaxeus-specific keys:</p>
+<p>Galaxeus-specific service keys:</p>
 
 <table style="width: 100%; max-width: 420px;">
     <thead>
@@ -163,7 +168,7 @@ Visual pinout of the PC's female LPT Backplate
 </pre>
 
 <p>
-<em>Warning:</em> Be careful when fiddling around with LEDs on the parallel ports, as shorting the pins can burn out the unprotected chips instantly. Avoid using onboard ports, you're much safer with cheap add-on cards. While some sources claim that certain ports cannot provide enough current to drive LEDs directly, testing across dozens of cards has shown that every single one was capable of providing enough current for this off-label use with modern LEDs.
+<em>Warning:</em> Be careful when fiddling around with LEDs on the parallel ports, as shorting the pins can burn out the unprotected chips instantly. Avoid using onboard ports; you're much safer with cheap add-on cards. While some sources claim that certain ports cannot provide enough current to drive LEDs directly, testing across dozens of cards has shown that every single one was capable of providing enough current for this off-label use with modern LEDs.
 </p>
 
 <br>
@@ -203,7 +208,7 @@ vsyncrate = 60
 
 <h3 class="section-title">*** 86Box ***</h3>
 
-<p>Galaxeus runs in 86Box better than under DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight microstutter when emulators try to translate the DOS game's native 67 Hz output to the 60 Hz refresh rate of the host OS TFT monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it runs faster, not slower, so no real problems here.</p>
+<p>Galaxeus runs better in 86Box than in DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight microstutter when emulators try to translate the DOS game's native 67 Hz output to the 60 Hz refresh rate of the host OS TFT monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it runs faster, not slower, so no real problems here.</p>
 
 <p>However, running Galaxeus at 60 Hz yields a much smoother result on all emulators:</p>
 
@@ -224,7 +229,7 @@ vsyncrate = 60
 
 <h3 class="section-title">*** Exotic Real Hardware ***</h3>
 
-<p>If you are playing on an old portable computer with an LCD or early TFT display, the exotic display controller may struggle with Galaxeus's 67 Hz vertical refresh rate. Again you can start the game with the /C0 switch, which forces the VGA to use a 25 MHz pixel clock and a 60 Hz vertical refresh rate:</p>
+<p>If you are playing on an old portable computer with an LCD or early TFT display, the exotic display controller may struggle with Galaxeus's 67 Hz vertical refresh rate. Again, you can start the game with the /C0 switch, which forces the VGA to use a 25 MHz pixel clock and a 60 Hz vertical refresh rate:</p>
 
 <ul style="list-style-type: none;">
    <li><code>GALAXEUS.COM /C0 &rarr; Sets 60 Hz screen refresh rate</code></li>
@@ -237,7 +242,7 @@ vsyncrate = 60
 
 <h3 class="section-title">*** Testing the Limits ***</h3>
 
-<p>If you're still with me at this point, I guess you're ready for some more adventurous experiments. Maybe you want to push things a little further on your precious pieces of '80s electroscrap? See what they can achieve under maximum stress?<br></p>
+<p>If you're still with me at this point, I guess you're ready for some more adventurous experiments. Maybe you want to push things a little further on your precious pieces of '80s electroscrap? Want to see what they can achieve under maximum stress?<br></p>
 <p>You can increase the VGA's H-sync rate via the /Hx switch, which reduces the horizontal total by x character clocks:</p>
 
 <figure class="shots">
@@ -251,10 +256,10 @@ vsyncrate = 60
 
 <p>Examples:</p>
 <ul>
-   <li><code>GALAXEUS.COM /H4&nbsp; &rarr; Gets you to 70 Hz / 70 FPS on standard VGA</code></li>
-   <li><code>GALAXEUS.COM /H10      &rarr; Gets you to 75 Hz / 75 FPS on standard VGA</code></li>
-   <li><code>GALAXEUS.COM /H18      &rarr; Gets you to 80 Hz / 80 FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
-   <li><code>GALAXEUS.COM /H32      &rarr; Gets you to 89 Hz / 89 FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
+   <li><code>GALAXEUS.COM  /H4   &rarr; Gets you to 70 Hz / 70 FPS on standard VGA</code></li>
+   <li><code>GALAXEUS.COM /H10   &rarr; Gets you to 75 Hz / 75 FPS on standard VGA</code></li>
+   <li><code>GALAXEUS.COM /H18   &rarr; Gets you to 80 Hz / 80 FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
+   <li><code>GALAXEUS.COM /H32   &rarr; Gets you to 89 Hz / 89 FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
 </ul>
 <br>
 <p>The /H switch can be combined with /C. The rates above assume the default clock (/C1); with /C0 they start from 60 Hz instead:</p>
@@ -279,7 +284,7 @@ vsyncrate = 60
 
 <h3 class="section-title">*** Higher Vertical Resolutions ***</h3>
 
-<p>The Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline making it 481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
+<p>The Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline, making it 481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
 
 <ul>
    <li><code>GALAXEUS.COM /V1 &rarr; Increases the resolution from 544 x 480 to 544 x 481.</code></li>
@@ -301,6 +306,9 @@ vsyncrate = 60
 
 <p>This may crash the system if it is too slow to handle the IRQ frequencies. However, you can give it a try. &#129310;</p>
 <br>
+
+
+<a href="../viewer/viewer.html?img=../pics/nobel_price_typo.png"><img src="../pics/nobel_price_typo.png" alt="Nobel Price - ctagory: typos"  style="width: 25vw; height: auto;"></a>
 
 <a href="../index.html" class="back-button left">&nbsp;&nbsp;back</a>
 
