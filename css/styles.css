@@ -2,205 +2,235 @@
 
 /* black background */
 body {
-    font-family: sans-serif;
-  /*   font-size: 1.125rem; */
-    line-height: 1.15;
-    margin: 20px;
-    padding: 0;
-    background-color: #000000;
-    color: #ffffff;
-    -webkit-text-size-adjust: 100%;
-    text-size-adjust: 100%;
+	font-family: sans-serif;
+	/* font-size: 1.125rem; */
+	line-height: 1.15;
+	/* margin: top right bottom left */
+	margin: 20px 20px 20px 20px;
+	/* padding: top right bottom left */
+	padding: 0px 0px 0px 0px;
+	background-color: #000000;
+	color: #ffffff;
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
 }
 
 /* keep images within screen width */
 img {
-    max-width: 100%;
-    height: auto;
+	max-width: 100%;
+	height: auto;
 }
 
 /* star background covers the entire window */
 #star-bg {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1;
-    pointer-events: none;
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	width: 100%;
+	height: 100%;
+	z-index: -1;
+	pointer-events: none;
 }
 
 /* text and graphics must stay above the moving stars */
 .content {
-    position: relative;
-    z-index: 1;
-    max-width: 800px;
-    margin: 0 auto;
-    overflow-wrap: break-word; /* wrap long URLs and words instead of overflowing */
+	position: relative;
+	z-index: 1;
+	max-width: 800px;
+	/* margin: top right bottom left */
+	margin: 0px auto 0px auto;
+	overflow-wrap: break-word; /* wrap long URLs and words instead of overflowing */
 }
 
 /* page & subpage headers */
 .header-style {
-    text-align: center;
-    padding: 48px 0 56px;
+	text-align: center;
+	/* padding: top right bottom left */
+	padding: 48px 0px 56px 0px;
 }
 
 /* Subpage headers */
 .header-style-sub {
-    text-align: center;
-    padding: 48px 0 16px;
+	text-align: center;
+	/* padding: top right bottom left */
+	padding: 48px 0px 16px 0px;
 }
 
 .main-nav {
-    text-align: center;
-    margin-bottom: 30px;
-    font-family: sans-serif;
+	text-align: center;
+	margin-bottom: 30px;
+	font-family: sans-serif;
 }
 
 .main-nav a {
-    margin: 0 8px;
-    text-decoration: none;
-    font-weight: bold;
-    color: #007bff;
+	/* margin: top right bottom left */
+	margin: 0px 8px 0px 8px;
+	text-decoration: none;
+	font-weight: bold;
+	color: #007bff;
 }
 
 .section-title {
-    text-align: center;
+	text-align: center;
 }
 
-/* the standard back button for subpages */
-.back-button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 10px 0 32px;
-    font: bold 14px sans-serif;
-    color: #007bff;
-    text-decoration: none;
-    transition: color 0.2s ease;
+/* the standard back & next buttons for subpages */
+.back-button,
+.next-button {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	/* margin: top right bottom left */
+	margin: 10px 0px 32px 0px;
+	font-weight: bold;
+	font-size: 14px;
+	font-family: sans-serif;
+	color: #007bff;
+	text-decoration: none;
+	transition: color 0.2s ease;
 }
 
 .back-button::before {
-    content: "";
-    border: solid transparent;
-    border-width: 11px 19px 11px 0;
-    border-right-color: currentColor;
+	content: "";
+	border-style: solid;
+	border-color: transparent;
+	/* border-width: top right bottom left */
+	border-width: 11px 19px 11px 0px;
+	border-right-color: currentColor;
 }
 
-.back-button:hover {
-    color: #004494;
+.next-button::after {
+	content: "";
+	border-style: solid;
+	border-color: transparent;
+	/* border-width: top right bottom left */
+	border-width: 11px 0px 11px 19px;
+	border-left-color: currentColor;
 }
 
-.back-button:focus-visible {
-    outline: 2px solid #3399ff;
-    outline-offset: 4px;
+.back-button:hover,
+.next-button:hover {
+	color: #004494;
+}
+
+.back-button:focus-visible,
+.next-button:focus-visible {
+	outline: 2px solid #3399ff;
+	outline-offset: 4px;
 }
 
 /* bottom back link on subpages: left-aligned */
 .back-button.left {
-    justify-content: flex-start;
-    margin-top: 32px;
+	justify-content: flex-start;
+	margin-top: 32px;
+}
+
+/* bottom next link on subpages: right-aligned */
+.next-button.right {
+	justify-content: flex-end;
+	margin-top: 32px;
 }
 
 .main-screenshots {
-    text-align: center;
+	text-align: center;
 }
 
 .main-screenshots figure {
-    display: inline-block;
-    vertical-align: top;
-    width: 360px;       /* fallback for older browsers */
-    width: 45%;
-    max-width: 360px;
-    min-width: 260px;   /* prevents horizontal overflow on very narrow phones */
-    margin: 15px 10px;
-    opacity: 0.85;
+	display: inline-block;
+	vertical-align: top;
+	width: 360px;		/* fallback for older browsers */
+	width: 45%;
+	max-width: 360px;
+	min-width: 260px;	/* prevents horizontal overflow on very narrow phones */
+	/* margin: top right bottom left */
+	margin: 15px 10px 15px 10px;
+	opacity: 0.85;
 }
 
 .main-screenshots img {
-    width: 100%;
-    height: auto;
-    display: block;
+	width: 100%;
+	height: auto;
+	display: block;
 }
 
 .main-screenshots figcaption,
 .shots figcaption {
-    font-size: .85em;
-    color: #aaa;
-    margin-top: 10px;
+	font-size: 0.85em;
+	color: #aaaaaa;
+	margin-top: 10px;
 }
 
 /* standard style for screenshots and pictures */
 .shots {
-    float: right;
-    width: 19em;       /* fallback for older browsers */
-    width: 45%;
-    max-width: 19em;
-    min-width: 11em;
-    margin: 10px 0 25px 20px;
-    text-align: center;
-    opacity: .85;
+	float: right;
+	width: 19em;		/* fallback for older browsers */
+	width: 45%;
+	max-width: 19em;
+	min-width: 11em;
+	/* margin: top right bottom left */
+	margin: 10px 0px 25px 20px;
+	text-align: center;
+	opacity: 0.85;
 }
 
 .shots img {
-    width: 100%;
-}
-
-.shots figcaption {
-    font-size: .85em;
-    color: #aaa;
-    margin-top: 10px;
+	width: 100%;
 }
 
 .story-funfair {
-    display: block;
-    width: 240px;
-    max-width: 100%;
-    height: auto;
-    margin: auto;
-    padding: 24px 0;
+	display: block;
+	width: 240px;
+	max-width: 100%;
+	height: auto;
+	/* margin: top right bottom left */
+	margin: auto auto auto auto;
+	/* padding: top right bottom left */
+	padding: 24px 0px 24px 0px;
 }
 
 /* the ISA card figure: floats left with its own size and spacing */
 .shots.left.card {
-    float: left;
-    width: 180px;      /* fallback for older browsers */
-    width: 20%;
-    max-width: 180px;
-    min-width: 150px;
-    margin: 10px 25px 15px 0;
+	float: left;
+	width: 180px;		/* fallback for older browsers */
+	width: 20%;
+	max-width: 180px;
+	min-width: 150px;
+	/* margin: top right bottom left */
+	margin: 10px 25px 15px 0px;
 }
 
 .shots.cabinet img {
-     border-radius: 16px;
+	/* border-radius: top-left top-right bottom-right bottom-left */
+	border-radius: 16px 16px 16px 16px;
 }
 
 /* removes the small gap below the image */
 .shots.card.left img {
-    display: block;
+	display: block;
 }
 
 /* the funfair picture: floats left with its own size and spacing */
 .shots.funfair {
-    float: left;
-    width: 220px;      /* fallback for older browsers */
-    width: 40%;
-    max-width: 220px;
-    min-width: 150px;
-    margin: 5px 10px 5px 0;
+	float: left;
+	width: 220px;		/* fallback for older browsers */
+	width: 40%;
+	max-width: 220px;
+	min-width: 150px;
+	/* margin: top right bottom left */
+	margin: 5px 10px 5px 0px;
 }
 
 /* dos text: can be used for vars, commands and batches */
 code.dos-txt {
-    font-size: 1.25em;
+	font-size: 1.25em;
 }
 
 /* links readable on the dark background */
 a {
-    color: #3399ff;
+	color: #3399ff;
 }
 
 /* remove stray underline on image links */
 a:has(img) {
-    text-decoration: none;
+	text-decoration: none;
 }
