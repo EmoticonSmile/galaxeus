@@ -102,14 +102,32 @@ img {
     margin-top: 32px;
 }
 
-.main-screenshots img {
+.main-screenshots {
+    text-align: center;
+}
+
+.main-screenshots figure {
+    display: inline-block;
+    vertical-align: top;
     width: 360px;       /* fallback for older browsers */
     width: 45%;
     max-width: 360px;
-    min-width: 280px;
-    height: auto;
-    margin: 15px 15px;
+    min-width: 260px;   /* prevents horizontal overflow on very narrow phones */
+    margin: 15px 10px;
     opacity: 0.85;
+}
+
+.main-screenshots img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.main-screenshots figcaption,
+.shots figcaption {
+    font-size: .85em;
+    color: #aaa;
+    margin-top: 10px;
 }
 
 /* standard style for screenshots and pictures */
