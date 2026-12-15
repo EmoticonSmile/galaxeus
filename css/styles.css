@@ -1,4 +1,4 @@
-/* styles.css */
+styles.css */
 
 /* black background */
 body {
@@ -39,7 +39,7 @@ img {
 	max-width: 800px;
 	/* margin: top right bottom left */
 	margin: 0px auto 0px auto;
-	overflow-wrap: break-word; /* wrap long URLs and words instead of overflowing */
+	word-wrap: break-word; /* wrap long URLs and words instead of overflowing */
 }
 
 /* page & subpage headers */
@@ -228,6 +228,7 @@ a {
 }
 
 /* remove stray underline on image links */
-a:has(img) {
+.main-screenshots a,
+.shots a {
 	text-decoration: none;
 }
