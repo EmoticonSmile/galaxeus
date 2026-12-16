@@ -110,7 +110,7 @@
 </ul>
 
 <p>Optional features:</p>
-<ul>11:26 13.12.2026
+<ul>
     <li>Parallel port card</li>
     <li>MDA card</li>
 </ul>
@@ -144,7 +144,7 @@ For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h,
 
 <figure class="shots right">
     <a href="../viewer/viewer.html?img=../pics/leds-crt.png"><img src="../pics/leds-crt.png" alt="Illuminated Buttons">
-    <figcaption>Illuminated buttons and;<br>common LPT adapter &#8981</figcaption>
+    <figcaption>Illuminated buttons and<br>common LPT adapter &#8981</figcaption>
     </a>
 </figure>
 
@@ -184,7 +184,7 @@ Visual pinout of the PC's female LPT Backplate
    <li><code>dosbox-x.exe -display green</code></li>
 </ul>
 
-<p>Generally, Galaxeus won't run as smoothly under DOSBox as it does on native hardware. This is due to a fundamental architectural limitation: both DOSBox and DOSBox-X experience audio stuttering when the emulated frame rate is higher than the monitor's actual refresh rate. This occurs because the emulator somehow cuddles video frames and audio data into tight, interdependent chunks.</p>
+<p>Generally, Galaxeus won't run as smoothly under DOSBox as it does on native hardware. This is due to a fundamental architectural limitation: both DOSBox and DOSBox-X experience audio stuttering when the emulated frame rate is higher than the monitor's actual refresh rate. This occurs because the emulator somehow bundles video frames and audio data into tight, interdependent chunks.</p>
 
 <p>With these settings in the <code class="dos-txt">DOSBox-&lt;fork&gt;.conf</code>, you're on the safe side if the TFT of the host operating system runs at 60 Hz:</p>
 
@@ -222,8 +222,8 @@ vsyncrate = 60
 <ul>
     <li><code>/C0 : 25.175 MHz / 60.0 Hz (available on all VGA cards)</code></li>
     <li><code>/C1 : 28.322 MHz / 67.4 Hz (available on all VGA cards) *game default</code></li>
-    <li><code>/C2 : External Clock (some enhanced SVGA may set 34.500 MHz) &rarr; std. VGA cards will freeze</code></li>
-    <li><code>/C3 : Reserved Clock (some enhanced SVGA may set 40.000 MHz) &rarr; std. VGA cards will freeze</code></li>
+    <li><code>/C2 : External Clock (some enhanced SVGA may set 34.500 MHz) &rarr; standard VGA cards will freeze</code></li>
+    <li><code>/C3 : Reserved Clock (some enhanced SVGA may set 40.000 MHz) &rarr; standard VGA cards will freeze</code></li>
 </ul>
 
 <p>&nbsp;</p>
@@ -244,7 +244,7 @@ vsyncrate = 60
 
 <h3 class="section-title">*** Testing the Limits ***</h3>
 
-<p>If you're still with me at this point, I guess you're ready for some more adventurous experiments. Maybe you want to push things a little further on your precious pieces of '80s electroscrap? Want to see what they can achieve under maximum stress?<br></p>
+<p>If you're still with me at this point, I guess you're ready for some more adventurous experiments. Maybe you want to push things a little further on your precious pieces of '80s silicon? Want to see what they can achieve under maximum stress?<br></p>
 <p>You can increase the VGA's H-sync rate via the /Hx switch, which reduces the horizontal total by x character clocks:</p>
 
 <figure class="shots right">
@@ -290,8 +290,8 @@ vsyncrate = 60
 <p>The Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline, making it 481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
 
 <ul>
-   <li><code>GALAXEUS.COM /V1 &rarr; Increases the resolution from 544 x 480 to 544 x 481.</code></li>
-   <li><code>GALAXEUS.COM /Vx &rarr; Generally adds x scanlines to the standard 480 vertical resolution.</code></li>
+   <li><code>GALAXEUS.COM /V1 &rarr; Increases the resolution from 544 x 480 to 544 x 481</code></li>
+   <li><code>GALAXEUS.COM /Vx &rarr; Generally adds x scanlines to the standard 480 vertical resolution</code></li>
 </ul>
 
 <p>Note on values: Settings where x &gt; 1 should only be used for testing purposes. A resolution of 482 or higher does not leave enough video memory to maintain two full frame pages. As a result, the upper part of the next frame will begin to show up at the lower border of the screen.</p>
