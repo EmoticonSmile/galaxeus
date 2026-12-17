@@ -5,22 +5,44 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Galaxeus - Full image viewer</title>
   <link rel="stylesheet" href="../css/styles.css">
+ 
   <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
     #viewer {
       position: fixed;
-      inset: 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
       z-index: 1;
       padding: 56px 24px 24px 24px;
       box-sizing: border-box;
     }
+    #viewer-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
     #viewer img {
-     max-width: 100%;
-     max-height: 100%;
-     object-fit: contain;
-     border-radius: 16px; /* 16px seems to be a nice edge-rounding for square pics */
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      margin: auto;
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      border-radius: 16px;
     }
     #close-btn {
       position: fixed;
@@ -41,9 +63,11 @@
 
   <!-- Canvas for the stars -->
   <canvas id="star-bg"></canvas>
-
+  
   <div id="viewer">
-    <img id="pic" alt="">
+    <div id="viewer-inner">
+      <img id="pic" alt="">
+    </div>
   </div>
 
   <button id="close-btn" onclick="goBack()">close</button>
