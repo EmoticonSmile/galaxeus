@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+ <html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxeus - The Source Code (80s Arcade Shooter in x86 Assembly)</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+<!-- Canvas for the stars -->
+<canvas id="star-bg"></canvas>
+
+<!-- Page content -->
+<div class="content">
+
+<div class="header-style sub">    
+<img src="source-crt.png" alt="The Source Code">
+</div>
+
+<a href="../index.html" class="back-button">&nbsp;&nbsp;back</a>
+
+<a href="../viewer/viewer.html?img=../pics/source_code.png"><img src="../pics/source_code.png" alt="The Source Code" class="header-round"></a>
+
+<p>No high-level programming language was used for Galaxeus, nor for the tools around it. Everything is written in assembly, even the custom meta-tools that generate include files from ASCII graphics and convert binary sound samples into raw definition sequences that can be fed directly to the assembler.</p>
+
+<p>Modern compilers are excellent at optimization, of course, but not for code like this. An assembler does not compile. It just... well, assembles. It does not ask too many questions when you do the weird stuff. I have never seen a compiler use the parity flag, place variables directly in the code stream, use self-modifying code, jump into the middle of an instruction so that the bytes serve two purposes, or rely on the undocumented SALC opcode and other dirty tricks to avoid branches.</p>
+
+<p>You can certainly use inline assembly in a high-level language, but eventually you'll reach the point where most of your codebase is inline assembly. And setting up stack frames for procedures is a huge waste of bus cycles. So why do this awkward dance from the very beginning, when you're going to end up using an assembler one day anyway? On top of that, you can't calculate the real execution speed of critical parts on paper. When you're really chasing cycles, you can't rely on an off-the-shelf profiler either. You're much better off with custom lowest-level profiling code built specifically for your case. If you think otherwise, send me a message, and we'll meet at the park at midnight.</p>
+
+<p>The assembler is the notorious MASM, as NASM was not around in the early 90s when this project was started. I tried using AI to convert the MASM code to modern NASM. Oh my... no way. It cannot be converted automatically; it has to be done by hand - and there aren't even any macros involved. At this point, I'm pretty sure MASM is our last line of defense against a full AI takeover. Just ask Claude - I'm pretty sure I gave him digital depression.</p>
+
+<p>In the end, I spent four months commenting the code in a professional manner. Of course, it already had plenty of comments, but they were written in a private gibberish mix of German and English that I definitely didn't want to publish. And, yes, I insisted on doing it in authentic '80s arcade style, too. Let's be honest, you have to comment assembly like no other language. Without it, looking back at code you spent weeks wrestling with some time ago feels like trying to decipher alien technology from the Roswell UFO.</p>
+
+<p>But documentation can be hard work, so a few years ago I discovered something: if you sneak jokes into the comments, the repetitive work actually becomes fun. You're not writing a reference manual anymore. You're writing a comedy. You actually get hooked, constantly looking for spots to drop a good, crude joke buried in the logic. Take this one, for example:</p>
+<pre><code>; No branches, no pipeline flushes
+; - shit flows so clean through the
+; CPU's plumbing you can hear it whistle.
+</code></pre>
+<p>If you find this funny, go check out the source code. If you don't, you're probably better off just playing the game.</p>
+
+<p>Getting this level of performance out of an old uncached 386SX required bypassing the standard BIOS functions and ignoring most academic assembly textbook fluff. I used some rather quirky and aggressive programming techniques like:</p>
+
+<ul>
+    <li><b>Extensive Self-Modifying Code (SMC):</b> eliminating slow branches and minimizing the binary size.</li>
+    <li><b>Opcode misalignment:</b> jumping directly into the middle of instructions for dual-purpose execution.</li>
+    <li><b>Embedded variables:</b> storing variables directly in the code stream to save critical memory bandwidth.</li>
+    <li><b>Parity Flag:</b> heavy use of this nearly forgotten oldie - the last real 8-bit warrior!</li>
+    <li><b>The undocumented SALC opcode:</b> replacing conditional branches with logic.</li>
+    <li><b>PIT manipulation:</b> bending the silicon's own spacetime by cranking the Programmable Interval Timer up and down, up and down until it starts drooling.</li>
+    <li><b>CPU halting:</b> completely halting the CPU (HLT) when there is nothing to do. Click. Lights out!</li>
+    <li><b>Stack hijacking:</b> using the CPU stack for high-speed bookkeeping of dirty VRAM bytes.</li>
+    <li><b>VRAM access optimization:</b> fast alignment detection for optimized word reads and writes to VRAM.</li>
+    <li><b>Custom VGA mode:</b> dropping low-resolution Mode X and customizing the high-resolution 640x480 planar mode for two pages with 16 colors at chwispy 544x480 and slurpee 67 Hz.</li>
+</ul>
+
+<p>As mentioned, the entire monolithic binary is currently only 55.1 KB. This includes all game logic, graphics, and full 11 kHz 8-bit digital audio samples for the Sound Blaster. If you drop the sample data, the game engine alone is just 12.5 KB (text on this page is about 5.2 KB).</p>
+
+<p>For the sound, I completely opted out of FM synthesis, as I've always found its distinctive tone slightly weird, and somehow a bit cheap. I could have saved tons of memory with FM, but real samples were the only way to get that punchy, authentic arcade sound.</p>
+
+<p>Just know that Galaxeus was the absolute best I could do when it comes to Real Mode Assembly. I couldn't have done it any better in a thousand lifetimes.</p>
+
+<p>Your thoughts and comments are always welcome, so please feel free to reach out by email:
+<a href="#mail"
+   onclick="this.href='mai'+'lto:'+'pling.core'+'@'+'gmx.de'; return true;"
+   style="text-decoration: none; unicode-bidi: bidi-override; direction: rtl;">ed.xmg@eroc.gnilp</a>
+</p>
+
+
+<p>Greetings from Germany - December 17, 2026</p>
+
+<p>Stephan Riediger (Pling)</p>
+
+<a href="../index.html" class="back-button left">&nbsp;&nbsp;back</a>
+
+</div>
+
+<script src="../js/stars.js"></script>
+
+</body>
+</html>
