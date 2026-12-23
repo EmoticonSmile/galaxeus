@@ -38,7 +38,7 @@
 
 <p>No special setup is required. Just run <code class="dos-txt">GALAXEUS.COM</code> at the DOS prompt, and it is ready to play.</p>
 
-<p>Galaxeus reads the sound card configuration from the DOS <code class="dos-txt">BLASTER</code> variable. You can also set or override the Sound Blaster settings via the command line, which I'll explain further down. Most systems will already have this variable set accordingly anyway.</p>
+<p>Galaxeus reads the sound card configuration from the DOS <code class="dos-txt">BLASTER</code> variable. You can also set or override the Sound Blaster settings via the command line, which I'll explain further down. Most systems will already have this variable set properly anyway.</p>
 
 <br>
 
@@ -50,7 +50,7 @@
     </a>
 </figure>
 
-<p>For convenience, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading. I heard there are some good books available in Braille.</p>
+<p>To make things easy, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading. I heard there are some good books available in Braille.</p>
 
 <p>If you don't know MAME, apply the first rule of the Hitchhiker's Guide: don't panic - I'll list the arcade controls a little further down.</p>
 
@@ -177,7 +177,7 @@ Visual pinout of the PC's female LPT Backplate
 <br>
 
 <h3 class="section-title">*** DOSBox and Friends ***</h3>
-11:53 21.12.2026
+
 <p>To view the debug/real-time game telemetry in DOSBox-X, start the emulator with a second monochrome display using:</p>
 
 <ul style="list-style-type: none;">
@@ -201,7 +201,7 @@ vsyncrate = 60
   <p><b>Hardware Risk for Vintage Equipment:</b><br><br>
   DO NOT attempt to use the /C (/C0 /C1 are safe!), /V, or /H tuning parameters on old, rare, or valuable collector's CRT monitors. Setting these values too aggressively can physically destroy vintage "fixed sync" CRT hardware. Use ONLY modern, robust multisync CRT equipment for testing!</p>
   <p><b>Compatibility Note for TFT/LCD Displays:</b><br><br>
-  Trying modes above 75 Hz on TFT or LCD displays is not recommended. Most modern flat panels cannot interpret frequencies past 75 Hz and will either go blank, display an "Out of Range" error, or malfunction entirely.</p>
+  Trying modes above 75 Hz on TFT or LCD displays is not recommended. Most modern flat panels cannot handle frequencies past 75 Hz and will either go blank, display an "Out of Range" error, or malfunction entirely.</p>
   <p class="warning-title"><b>Use these advanced tuning features at your own risk!</b></p>
 </div>
 
@@ -212,7 +212,7 @@ vsyncrate = 60
 
 <p>Galaxeus runs better in 86Box than in DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight microstutter when emulators try to translate the DOS game's native 67 Hz output to the 60 Hz refresh rate of the host OS TFT monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it runs faster, not slower, so no real problems here.</p>
 
-<p>However, running Galaxeus at 60 Hz yields a much smoother result on all emulators:</p>
+<p>However, running Galaxeus at 60 Hz gives a much smoother result on all emulators:</p>
 
 <ul style="list-style-type: none;">
    <li><code>GALAXEUS.COM /C0 &rarr; Sets 60 Hz screen refresh rate</code></li>
@@ -255,7 +255,7 @@ vsyncrate = 60
 
 <p><code>GALAXEUS.COM /H1</code> will slightly increase it by around 0.71 Hz.</p>
 
-<p>This will make your silicon sweat a little more with each step upward.</p>
+<p>This will make your silicon sweat a little more with each step up.</p>
 
 <p>Examples:</p>
 <ul>
@@ -278,7 +278,7 @@ vsyncrate = 60
 
 <p>How high you can go depends on your VGA card's VRAM speed, CRT controller, and DAC. However, all VGA cards I tested reached at least 75 Hz before showing problems. Based on my tests, you can expect most cards to reach around 78 Hz.</p>
 
-<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA managed a rock-solid 89 Hz/FPS on a CRT, running on my slow 80386SX test bench - completely free of stutter or visual distortion. Pushing the display refresh rate that high while maintaining a constant frame rate is quite extraordinary for an ISA VGA card, especially when you consider that it's running on a cut-down 386SX with its limited 16-bit data bus!</p>
+<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA managed a rock-solid 89 Hz/FPS on a CRT, running on my slow 80386SX test bench - completely free of stutter or visual distortion. Pushing the display refresh rate that high while maintaining a constant frame rate is pretty impressivey for an ISA VGA card, especially when you consider that it's running on a cut-down 386SX with its limited 16-bit data bus!</p>
 
 <p>Nevertheless, all TFTs I've tested were incapable of interpreting a V-sync faster than 75 Hz. Therefore, I recommend trying to max out the settings only on modern multisync CRTs.</p>
 
@@ -301,13 +301,13 @@ vsyncrate = 60
 
 <h3 class="section-title">*** CPU Speed ***</h3>
 
-<p>The program runs a small benchmark at startup and refuses to launch Galaxeus if the system is incapable of running at least 1014 cycles/ms. You can force it to ignore this with the /I switch:</p>
+<p>The program runs a small benchmark at startup and refuses to launch Galaxeus if the system is incapable of running at least ~1500 cycles/ms. You can force it to ignore this with the /S switch:</p>
 
 <ul style="list-style-type: none;">
-   <li><code>GALAXEUS.COM /I &rarr; Ignore CPU benchmark result at startup</code></li>
+   <li><code>GALAXEUS.COM /S &rarr; Ignore CPU benchmark result at startup (slow PC)</code></li>
 </ul>
 
-<p>This may crash the system if it is too slow to handle the IRQ frequencies. However, you can give it a try. &#129310;</p>
+<p>This may crash the system if it is too slow to handle the IRQ frequencies. Still, you can give it a try. &#129310;</p>
 
 <br>
 
