@@ -216,12 +216,18 @@ img {
 /* the funfair picture: floats left with its own size and spacing */
 .shots.funfair {
         float: left;
-        width: 220px;                   /* fallback for older browsers */
-        width: 40%;
-        max-width: 220px;
+        width: 240px;                   /* fallback for older browsers */
+        width: 45%;
+        max-width: 240px;
         min-width: 150px;
      /* margin: top right bottom left */
-        margin: 8px 10px 8px 0px;
+        margin: 8px 16px 8px 0px;
+}
+
+/* rounded corners for right-floated images */
+.shots.funfair img {
+     /* border-radius: top-left top-right bottom-right bottom-left */
+        border-radius: 16px 16px 16px 16px;
 }
 
 /* rounded corners for right-floated images */
