@@ -42,7 +42,7 @@
 
 <br>
 
-<h3 class="section-title">*** Keys and Service Screen ***</h3>
+<h3 class="section-title">* * * Keys and Service Screen * * *</h3>
 
 <figure class="shots">
     <a href="../viewer/viewer.html?img=../pics/scr_cal-crt.png"><img src="../pics/scr_cal-crt.png" alt="The Service Screen">
@@ -98,9 +98,8 @@
 </table>
 
 <br>
-<br>
 
-<h3 class="section-title">*** Requirements ***</h3>
+<h3 class="section-title">* * * Requirements * * *</h3>
 
 <p>Your system must meet these minimum requirements:</p>
 <ul>
@@ -136,14 +135,13 @@ For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h,
 <p>Galaxeus automatically detects the presence of an optional MDA card and will then send game telemetry and debug data to the text display. It's a pretty cool and unique feature, and I highly recommend giving it a try.</p> 
 
 <br>
-<br>
 
-<h3 class="section-title">*** LEDs ***</h3>
+<h3 class="section-title">* * * Blinkenlights * * *</h3>
 
-<p>If parallel ports are found, Galaxeus will assume that there are Blinkenlights connected to the <strong>highest port</strong> and set them accordingly:</p> 
+<p>If parallel ports are found, Galaxeus will assume that there are LEDs connected to the <strong>highest port</strong> and set them accordingly:</p> 
 
 <figure class="shots right">
-    <a href="../viewer/viewer.html?img=../pics/leds-crt.png"><img src="../pics/leds-crt.png" alt="Illuminated Buttons">
+    <a href="../viewer/viewer.html?img=../pics/leds.png"><img src="../pics/leds.png" alt="Illuminated Buttons">
     <figcaption>Illuminated buttons and<br>common LPT adapter &#8981</figcaption>
     </a>
 </figure>
@@ -174,9 +172,8 @@ Visual pinout of the PC's female LPT Backplate
 </p>
 
 <br>
-<br>
 
-<h3 class="section-title">*** DOSBox and Friends ***</h3>
+<h3 class="section-title">* * * DOSBox and Friends * * *</h3>
 
 <p>To view the debug/real-time game telemetry in DOSBox-X, start the emulator with a second monochrome display using:</p>
 
@@ -196,7 +193,7 @@ vsyncrate = 60
 <br>
 
 <div style="color: #ff3333; background: rgba(32, 32, 32, 0.2); border: 2px solid yellow; padding: 12px;">
-  <p class="warning-title"><b><center>*** IMPORTANT WARNING &amp; DISCLAIMER ***</center></b></p>
+  <p class="warning-title"><b><center>* * * IMPORTANT WARNING &amp; DISCLAIMER * * *</center></b></p>
   <p class="warning-title"><b>PLEASE READ BEFORE USING THE TUNING PARAMETERS DESCRIBED BELOW (/C, /V, /H)</b></p>
   <p><b>Hardware Risk for Vintage Equipment:</b><br><br>
   DO NOT attempt to use the /C (/C0 /C1 are safe!), /V, or /H tuning parameters on old, rare, or valuable collector's CRT monitors. Setting these values too aggressively can physically destroy vintage "fixed sync" CRT hardware. Use ONLY modern, robust multisync CRT equipment for testing!</p>
@@ -206,9 +203,8 @@ vsyncrate = 60
 </div>
 
 <br>
-<br>
 
-<h3 class="section-title">*** 86Box ***</h3>
+<h3 class="section-title">* * * 86Box * * *</h3>
 
 <p>Galaxeus runs better in 86Box than in DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight microstutter when emulators try to translate the DOS game's native 67 Hz output to the 60 Hz refresh rate of the host OS TFT monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it runs faster, not slower, so no real problems here.</p>
 
@@ -227,9 +223,8 @@ vsyncrate = 60
 </ul>
 
 <br>
-<br>
 
-<h3 class="section-title">*** Exotic Real Hardware ***</h3>
+<h3 class="section-title">* * * Exotic Real Hardware * * *</h3>
 
 <p>If you are playing on an old portable computer with an LCD or early TFT display, the exotic display controller may struggle with Galaxeus's 67 Hz vertical refresh rate. Again, you can start the game with the /C0 switch, which forces the VGA to use a 25 MHz pixel clock and a 60 Hz vertical refresh rate:</p>
 
@@ -240,11 +235,11 @@ vsyncrate = 60
 <p>Note: At 60 Hz, Galaxeus will run slower (about 11%), because its internal timing is synchronized to the display's vertical refresh. But at least it runs. &#128521;</p>
 
 <br>
-<br>
 
-<h3 class="section-title">*** Testing the Limits ***</h3>
+<h3 class="section-title">* * * Testing the Limits * * *</h3>
 
 <p>If you're still with me at this point, I guess you're ready for some more adventurous experiments. Maybe you want to push things a little further on your precious pieces of '80s silicon? Want to see what they can achieve under maximum stress?<br></p>
+
 <p>You can increase the VGA's H-sync rate via the /Hx switch, which reduces the horizontal total by x character clocks:</p>
 
 <figure class="shots right">
@@ -253,9 +248,10 @@ vsyncrate = 60
     </a>
 </figure>
 
-<p><code>GALAXEUS.COM /H1</code> will slightly increase it by around 0.71 Hz.</p>
+<p><code>GALAXEUS.COM /H1</code> will slightly increase V-sync by around 0.68 Hz.<p>
 
-<p>This will make your silicon sweat a little more with each step up.</p>
+<p>This happens because the slightly faster horizontal scanlines add up to boost the vertical refresh rate. The V-sync increase is non-linear since the math is inverse; each additional step gives an even bigger boost. This will make your VGA sweat a little more with each step down. The VGA doesn't care at all, but your CRT's safe word is <em>ziiip</em>.</p>
+
 
 <p>Examples:</p>
 <ul>
@@ -265,13 +261,12 @@ vsyncrate = 60
    <li><code>GALAXEUS.COM /H32   &rarr; Gets you to 89 Hz/FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
 </ul>
 <br>
-<p>The /H switch can be combined with /C. The rates above assume the default clock (/C1); with /C0 they start from 60 Hz instead:</p>
+<p>The /H switch can be combined with /C. The rates above assume the default clock /C1 (28.322 MHz); with /C0 (25.175 MHz= they start from 60 Hz instead:</p>
 
 <ul>
-   <li><code>GALAXEUS.COM /C0 /H4 &rarr; Combines both switches (starts from 60 Hz instead of 67.4 Hz) and gets you to about 62.8 Hz</code></li>
+   <li><code>GALAXEUS.COM /C0 /H4 &rarr; Combines both switches (starts from 60 Hz instead of 67.4 Hz) and gets you to about 62.4 Hz</code></li>
 </ul>
 
-<br>
 <br>
 
 <h4>HARDWARE LIMITATIONS:</h4>
@@ -283,9 +278,8 @@ vsyncrate = 60
 <p>Nevertheless, all TFTs I've tested were incapable of interpreting a V-sync faster than 75 Hz. Therefore, I recommend trying to max out the settings only on modern multisync CRTs.</p>
 
 <br>
-<br>
 
-<h3 class="section-title">*** Higher Vertical Resolutions ***</h3>
+<h3 class="section-title">* * * Higher Vertical Resolutions * * *</h3>
 
 <p>The Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline, making it 481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
 
@@ -297,9 +291,8 @@ vsyncrate = 60
 <p>Note on values: Settings where x &gt; 1 should only be used for testing purposes. A resolution of 482 or higher does not leave enough video memory to maintain two full frame pages. As a result, the upper part of the next frame will begin to show up at the lower border of the screen.</p>
 
 <br>
-<br>
 
-<h3 class="section-title">*** CPU Speed ***</h3>
+<h3 class="section-title">* * * CPU Speed * * *</h3>
 
 <p>The program runs a small benchmark at startup and refuses to launch Galaxeus if the system is incapable of running at least ~1500 cycles/ms. You can force it to ignore this with the /S switch:</p>
 

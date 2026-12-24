@@ -2,6 +2,11 @@
 /* styles.css - 100% tab-free zone, pure spaces only */
 /* the tabstop was one of the biggest mistakes of humanity anyway followed by the USB-A plug */
 
+/* Galaxeus version identifier <main>.<sub>.<boot-rom> */
+.version::after {
+        content: "8.43.5";
+}
+
 /* black background */
 body {
         font-family: sans-serif;
@@ -221,7 +226,7 @@ img {
         max-width: 240px;
         min-width: 150px;
      /* margin: top right bottom left */
-        margin: 8px 16px 8px 0px;
+        margin: 12px 16px 8px 0px;
 }
 
 /* rounded corners for right-floated images */
