@@ -230,9 +230,9 @@ img {
 /* the funfair picture: floats left with its own size and spacing */
 .shots.funfair {
         float: left;
-        width: 280px;                   /* fallback for older browsers */
+        width: 300px;                   /* fallback for older browsers */
         width: 45%;
-        max-width: 280px;
+        max-width: 300px;
         min-width: 160px;
      /* margin: top right bottom left */
         margin: 12px 16px 8px 0px;
