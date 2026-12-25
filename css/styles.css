@@ -79,6 +79,15 @@ img {
         color: #007bff;
 }
 
+
+.cursor {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
 /* centered section headings */
 .section-title {
         text-align: center;
@@ -221,10 +230,10 @@ img {
 /* the funfair picture: floats left with its own size and spacing */
 .shots.funfair {
         float: left;
-        width: 240px;                   /* fallback for older browsers */
+        width: 280px;                   /* fallback for older browsers */
         width: 45%;
-        max-width: 240px;
-        min-width: 150px;
+        max-width: 280px;
+        min-width: 160px;
      /* margin: top right bottom left */
         margin: 12px 16px 8px 0px;
 }
