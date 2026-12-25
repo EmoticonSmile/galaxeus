@@ -175,7 +175,7 @@ Visual pinout of the PC's female LPT Backplate
 
 <h3 class="section-title">* * * DOSBox and Friends * * *</h3>
 
-<p>To view the debug/real-time game telemetry in DOSBox-X, start the emulator with a second monochrome display using:</p>
+<p>To view the debug/real-time game telemetry in D17:36 25.12.2026OSBox-X, start the emulator with a second monochrome display using:</p>
 
 <ul style="list-style-type: none;">
    <li><code>dosbox-x.exe -display green</code></li>
@@ -192,13 +192,30 @@ vsyncrate = 60
 
 <br>
 
-<div style="color: #ff3333; background: rgba(32, 32, 32, 0.2); border: 2px solid yellow; padding: 12px;">
-  <p class="warning-title"><b><center>* * * IMPORTANT WARNING &amp; DISCLAIMER * * *</center></b></p>
+<!-- Warning box container:
+     - background: Semi-transparent dark gray fill + crisp, non-stretching 45deg hazard stripes on top and bottom
+     - padding: 20px top/bottom (8px stripe + 12px inner spacing), 12px left/right -->
+
+<div style="background:
+  repeating-linear-gradient(-45deg, #ffd700 0, #ffd700 8px, #1a1a1a 8px, #1a1a1a 16px) top / 100% 10px no-repeat,
+  repeating-linear-gradient(-45deg, #ffd700 0, #ffd700 8px, #1a1a1a 8px, #1a1a1a 16px) bottom / 100% 10px no-repeat,
+  rgba(32, 32, 32, 0.2);
+  padding: 20px 12px;">
+
+  <p class="warning-title" style="text-align: center;"><b>* * * IMPORTANT WARNING &amp; DISCLAIMER * * *</b></p>
+
   <p class="warning-title"><b>PLEASE READ BEFORE USING THE TUNING PARAMETERS DESCRIBED BELOW (/C, /V, /H)</b></p>
+
   <p><b>Hardware Risk for Vintage Equipment:</b><br><br>
-  DO NOT attempt to use the /C (/C0 /C1 are safe!), /V, or /H tuning parameters on old, rare, or valuable collector's CRT monitors. Setting these values too aggressively can physically destroy vintage "fixed sync" CRT hardware. Use ONLY modern, robust multisync CRT equipment for testing!</p>
+  DO NOT attempt to use the /C (/C0 /C1 are safe!), /V, or /H tuning parameters on old, rare, or valuable collector's CRT monitors.
+  Setting these values too aggressively can physically destroy vintage fixed sync CRT hardware. Use ONLY modern, robust multisync
+  equipment for testing!</p>
+
   <p><b>Compatibility Note for TFT/LCD Displays:</b><br><br>
-  Trying modes above 75 Hz on TFT or LCD displays is not recommended. Most modern flat panels cannot handle frequencies past 75 Hz and will either go blank, display an "Out of Range" error, or malfunction entirely.</p>
+
+  Trying modes above 75 Hz on TFT or LCD displays is not recommended. Most modern flat panels cannot handle frequencies
+  past 75 Hz and will either go blank, display an "Out of Range" error, or malfunction entirely.</p>
+
   <p class="warning-title"><b>Use these advanced tuning features at your own risk!</b></p>
 </div>
 
