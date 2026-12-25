@@ -47,15 +47,15 @@
     </figure>
 </div>
 
-<p>Back in the early '80s, arcade machines in the German <i>Pommesbuden</i> (snack bars) and malls were in a league of their own. While our home computers usually got simplified, clunky, and often disappointing ports, we stared at those arcade cabinets with jealousy. Over the years, I've worked on this ambitious project to narrow that gap. It's my late antidote to those sad ports. Galaxeus is engineered to look and behave like a real machine of those days and runs smoothly on the slowest vintage 386 hardware. Even a puny 8-bit VGA card is enough to run it at a rock-solid 67 frames per second in a 16-color high-resolution mode. That probably sounds like an odd frame rate, but it's completely safe: it's simply the result of a built-in step-up in the VGA's pixel clock rather than risky, exotic timings. You can find further technical details in the Readme. Written in pure assembly, with no frameworks or abstractions, it squeezes every bit of performance out of the machine. This speed, paired with authentic coin-op presentation, brings the real arcade feel to the old iron. Actually, I'm slowly turning into a piece of old iron myself lately. Right now I am sitting at my tinkering table staring at the vintage hardware, and it stares right back at me, both of us wondering where all the time has gone.</p>
+<p>Back in the early '80s, arcade machines in the German <i>Pommesbuden</i> (snack bars) and malls were in a league of their own. While our home computers usually got simplified, clunky, and often disappointing ports, we stared at those arcade cabinets with jealousy. Over the years, I've worked on this ambitious project to narrow the quality gap. Consider it my late antidote to those sad ports we had to deal with. Galaxeus is engineered to look and behave like a real machine of those days and runs smoothly on the slowest vintage 386 hardware. Even a puny 8-bit VGA card is enough to run it at a rock-solid 67 frames per second in a 16-color high-resolution mode. 67 Hz probably sounds like an odd frame rate, but it's just a completely safe built-in step-up in the VGA's pixel clock rather than using risky, exotic timings that might give your display trouble. You can find further technical details along with tuning options in the Readme. Written in pure assembly, with no frameworks or abstractions, it squeezes every bit of performance out of the machine. This speed, paired with authentic coin-op presentation, brings the real arcade feel to the old iron. Ironically, I'm slowly turning into a piece of old iron myself lately. Yesterday was Christmas, and right now, I'm sitting here at my tinkering table staring at the vintage hardware, and it stares right back at me, both of us wondering where all the time has gone.</p>
 
-<figure class="shots">
+<figure class="shots right">
    <a href="viewer/viewer.html?img=../pics/scr_tele-crt.png"><img src="pics/scr_tele-crt.png" alt="In-Game Telemetry">
    <figcaption>In-Game Telemetry &#8981;</figcaption>
    </a>
 </figure>
 
-<p>As a somewhat nerdy bonus, having an extra MDA or Hercules card installed automatically activates a dedicated text display for live in-game telemetry. It started out purely as my debugging tool on bare metal, and somehow evolved on its own into a full live telemetry monitor just because it looked too good not to use. Well, it's perhaps a little over the top and eats up a precious 228 bytes, but man... it's cool. If you are really after those 228 bytes, you can always build it without this feature - I added a special switch for people who are fun at parties.</p>
+<p>As a nerdy bonus on top of the game, having an extra Monochrome or Hercules card installed automatically activates a dedicated text display for live in-game telemetry. It started out purely as my debugging tool on bare metal, and somehow evolved on its own into a full live telemetry monitor just because it looked too good not to use. Well, it's perhaps a little over the top and eats up a precious 228 bytes, but man... it's cool. If you are really after those 228 bytes, you can always build it without this feature - I added a special switch for people who are fun at parties.</p>
 
 <p>Just like a real arcade machine, Galaxeus comes with a good old-fashioned attract mode. If you leave it alone on the title screen, it starts playing short demos to show off the game. And it doesn't just fly around erratically like I drive home after coding for 12 hours straight. I built a system so it looks like a real player is holding the stick, pulling off proper maneuvers, last-second dodges, and aimed shots. I wanted the cabinet to feel alive when nobody is playing. Basically, it's my own little piece of fake AI. It actually went through a kind of training, playing 65,536 games - nothing like what you might imagine when thinking of real AI models, though. At the end of the day, it's still fake, but it works surprisingly well, and I'm quite proud of it. The whole thing fits into just 140 bytes. I like to call it Altman's wildest dream.</p>
 
@@ -77,8 +77,6 @@
 
 <p>Besides the size and speed, the look and feel of this engine comes straight from my core memories of the '80s arcade machines I grew up with. Recreating and polishing that to near-perfection was the most satisfying part along the way. It's also the reason the release got pushed back for so long, I just couldn't stop tweaking it. In the end, I even documented the source code in '80s arcade programmer style, evening after evening, gambling happily with the little sanity I had left by that point.</p>
 
-<p>&nbsp;</p>
-
 <figure class="shots funfair">
     <a href="viewer/viewer.html?img=../pics/showmans_caravan.png"><img src="pics/showmans_caravan.png" alt="In the Caravan '81">
     <figcaption>In the Caravan '81 &#8981;</figcaption>
@@ -96,10 +94,9 @@
 <p>The game I played was <i>Galaxian</i>. Now that I look at it, Galaxeus sounds remarkably similar - must be a weird coincidence. Anyway, that moment sparked a lifelong fascination with computers, making me want to understand how machines like that work and maybe learn how to build one myself one day. Over the last few years, turning that childhood memory into a real arcade cabinet has become my favorite way to unwind. It's my reminder of why so many of us maybe fell in love with computing in the first place.</p>
 
 <p>As I am writing these lines, a rather absurd episode involving arcade machines in Germany comes to my mind: on April 1, 1985, the government banned them from public spaces, and from then on anyone under 16 was only allowed to play with a parent present. Meaning you could still play Pac-Man, but you now needed Mommy to hold your hand and tell you the monsters aren't real or something. Germany at its finest... I am not making this up. Luckily, many owners (even the malls) left the machines right where they were and looked the other way when you were playing. <i>O tempora, o mores!</i> The law was finally dropped on April 1, 2003, making it probably the longest April Fools' joke in history.</p>
+<br>
 
-<p>&nbsp;</p>
-
-<p><b>A Note on Emulators</b></p>
+<h4>A Note on Emulators</h4>
 
 <p>Galaxeus operates right at the hardware's edge and doesn't run quite as smoothly in emulators like DOSBox or 86Box as it does on real hardware. This is due to a fundamental architectural limitation in how they handle audio and video. Whenever the emulated frame rate differs from your display's native refresh, video and audio chunks may occasionally stutter during the transition to your monitor's actual refresh rate, regardless of how powerful your system is. Your PC might run <i>Cyberpunk 2077</i> in 8K at 144 FPS, and Galaxeus in the emulator could still stutter. The Readme provides some tips on how to work around this - I definitely got a few gray hairs over it.</p>
 
@@ -125,9 +122,13 @@
     </tbody>
 </table>
 
-<p>&nbsp;</p>
+<br>
 
 <p><a href="downloads/downloads.html">Download Galaxeus</a> and see what it can do on your retro setup.</p>
+
+<p>Greetings from Germany - December 25, 2026</p>
+
+<p>Stephan Riediger (Pling)</p>
 
 </div>
  
