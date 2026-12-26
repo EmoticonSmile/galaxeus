@@ -213,7 +213,7 @@ img {
      /* margin: top right bottom left */
         margin: auto auto auto auto;
      /* padding: top right bottom left */
-        padding: 24px 0px 24px 0px;
+        padding: 8px 0px 24px 0px;
 }
 
 /* the isa card figure: floats left with its own size and spacing */
