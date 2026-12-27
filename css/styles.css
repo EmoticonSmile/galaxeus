@@ -79,7 +79,7 @@ img {
         color: #007bff;
 }
 
-
+/* the blinking cursor */
 .cursor {
   animation: blink 1s step-end infinite;
 }
@@ -153,6 +153,16 @@ img {
         margin-top: 32px;
 }
 
+/* the links in the text passages */
+.inline-link {
+        white-space: nowrap;
+        text-decoration: none;
+     /* semi-bold, as bold looks to brutalistic */
+        font-weight: 600;
+        color: #007bff;
+}
+
+
 /* main page screenshot gallery */
 .main-screenshots {
         text-align: center;
@@ -201,7 +211,7 @@ img {
 .shots figcaption {
         font-size: 0.85em;
         color: #aaaaaa;
-        margin-top: 10px;
+        margin-top: 16px;
 }
 
 /* centered circular header graphic */
