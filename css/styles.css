@@ -28,6 +28,11 @@ img {
         height: auto;
 }
 
+/* links readable on the dark background */
+a {
+        color: #3399ff;
+}
+
 /* star background covers the entire window */
 #star-bg {
         position: fixed;
@@ -54,13 +59,25 @@ img {
 .header-style {
         text-align: center;
      /* padding: top right bottom left */
-        padding: 48px 0px 56px 0px;
+        padding: 48px 0px 48px 0px;
 }
 
 /* subpage headers */
 .header-style.sub {
      /* padding: top right bottom left */
         padding: 48px 0px 16px 0px;
+}
+
+/* centered circular graphic under header */
+.header-round {
+        display: block;
+        width: 240px;
+        max-width: 100%;
+        height: auto;
+     /* margin: top right bottom left */
+        margin: auto auto auto auto;
+     /* padding: top right bottom left */
+        padding: 8px 0px 24px 0px;
 }
 
 /* top navigation bar */
@@ -214,17 +231,6 @@ img {
         margin-top: 16px;
 }
 
-/* centered circular header graphic */
-.header-round {
-        display: block;
-        width: 240px;
-        max-width: 100%;
-        height: auto;
-     /* margin: top right bottom left */
-        margin: auto auto auto auto;
-     /* padding: top right bottom left */
-        padding: 8px 0px 24px 0px;
-}
 
 /* the isa card figure: floats left with its own size and spacing */
 .shots.isa-card {
@@ -263,11 +269,6 @@ img {
 /* dos text: can be used for vars, commands and batches */
 code.dos-txt {
         font-size: 1.25em;
-}
-
-/* links readable on the dark background */
-a {
-        color: #3399ff;
 }
 
 /* remove stray underline on image links */
