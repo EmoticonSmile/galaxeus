@@ -235,13 +235,20 @@ a {
 /* the isa card figure: floats left with its own size and spacing */
 .shots.isa-card {
         float: left;
-        width: 180px;                   /* fallback for older browsers */
-        width: 20%;
-        max-width: 180px;
-        min-width: 150px;
+        width: 200px;                   /* fallback for older browsers */
+        width: 25%;
+        max-width: 220px;
+        min-width: 180px;
      /* margin: top right bottom left */
         margin: 12px 25px 12px 0px;
 }
+
+/* rounded corners for ISA-card image */
+.shots.isa-card img {
+     /* border-radius: top-left top-right bottom-right bottom-left */
+        border-radius: 16px 16px 16px 16px;
+}
+
 
 /* the funfair picture: floats left with its own size and spacing */
 .shots.funfair {
