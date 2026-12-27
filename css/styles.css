@@ -59,13 +59,13 @@ a {
 .header-style {
         text-align: center;
      /* padding: top right bottom left */
-        padding: 48px 0px 48px 0px;
+        padding: 40px 0px 48px 0px;
 }
 
 /* subpage headers */
 .header-style.sub {
      /* padding: top right bottom left */
-        padding: 48px 0px 16px 0px;
+        padding: 40px 0px 16px 0px;
 }
 
 /* centered circular graphic under header */
