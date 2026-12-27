@@ -267,7 +267,7 @@ vsyncrate = 60
 
 <p><code>GALAXEUS.COM /H1</code> will slightly increase V-sync by around 0.68 Hz.<p>
 
-<p>This happens because the slightly faster horizontal scanlines add up to boost the vertical refresh rate. The V-sync increase is non-linear since the math is inverse; each additional step gives an even bigger boost. This will make your VGA sweat a little more with each step down. The VGA doesn't care at all, but your CRT's safe word is <em>ziiip</em>.</p>
+<p>This happens because the slightly faster horizontal scanlines add up to boost the vertical refresh rate. The V-sync increase is non-linear since the math is inverse; each additional step gives an even bigger boost. This will make your VGA sweat a little more with each step down. The VGA doesn't care at all, but remember, your CRT's safe word is <em>ziiip</em>.</p>
 
 
 <p>Examples:</p>
@@ -298,7 +298,7 @@ vsyncrate = 60
 
 <h3 class="section-title">* * * Higher Vertical Resolutions * * *</h3>
 
-<p>The Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline, making it 481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
+<p>The Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline, making it 544 x 481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
 
 <ul>
    <li><code>GALAXEUS.COM /V1 &rarr; Increases the resolution from 544 x 480 to 544 x 481</code></li>
