@@ -4,7 +4,7 @@
 
 /* Galaxeus version identifier <main>.<sub>.<boot-rom> */
 .version::after {
-        content: "8.43.5";
+        content: "8.44.5";
 }
 
 /* black background */
