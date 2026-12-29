@@ -96,13 +96,38 @@ a {
         color: #007bff;
 }
 
-/* the blinking cursor */
-.cursor {
-  animation: blink 1s step-end infinite;
+/* blinking cursor */
+@keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
 }
 
-@keyframes blink {
-  50% { opacity: 0; }
+.cursor {
+        animation: blink 1s step-end infinite;
+}
+
+
+/* blinking "INSERT COIN" with slight CRT burn-in */
+@keyframes coin-blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.1; }
+}
+
+/* special arcade attract-screen "INSERT COIN" download link */
+.insert-coin {
+        font-family: "Courier New", Courier, monospace;
+        font-size: 1.3rem;
+        font-weight: bold;
+        letter-spacing: 0.18em;
+        color: #00d8d8;
+        text-decoration: none;
+        text-shadow: 0 0 8px #007a7a;
+        animation: coin-blink 1.5s step-end infinite;
+}
+
+.insert-coin:hover {
+  color: #ffffff;
+  text-shadow: 0 0 12px #00ffff;
 }
 
 /* centered section headings */
