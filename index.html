@@ -30,7 +30,7 @@
   <a href="impressum/impressum.html">[Impressum]</a>
 </nav>
 
-<p>Welcome to <b>Galaxeus</b> - my authentic &rsquo;80s DOS and bare-metal arcade shooter written entirely in x86 assembly language. Built specifically for vintage ISA PC hardware, it brings a real arcade-grade experience to machines that are now more than four decades old.<p>
+<p>Welcome to <b>Galaxeus</b> - my authentic &rsquo;80s DOS and bare-metal arcade shooter written entirely in x86 assembly language. It's built specifically for vintage ISA PC hardware, bringing a real arcade-grade experience to machines now nearly four decades old.<p>
 
 <p style="text-align: center"><a href="downloads/downloads.html" class="inline-link">Download Galaxeus &raquo;</a></p>
 
@@ -51,9 +51,9 @@
 
 <p>Back in the early '80s, arcade machines in the German <i>Pommesbuden</i> (snack bars) and malls were in a league of their own. While our home computers usually got simplified, clunky, and often disappointing ports, we stared at the real cabinets with jealousy. Over the years, I've worked on this ambitious project to narrow that gap. Consider it my late antidote to those sad ports we grew up with.</p>
 
-<p>Galaxeus is engineered to look and behave like a real arcade machine of those days and runs smoothly on the slowest vintage 386 hardware with standard VGA. Even an 8-bit VGA is sufficent to run it at a rock-solid 67 frames per second in its 16-color high-resolution mode. Running it at 67&nbsp;Hz probably sounds like an odd frequency, but it's actually the result of a safe default step-up in the VGA's pixel clock that causes no trouble on any display. You can find further technical details along with some tuning options in the Readme.</p>
+<p>Galaxeus is engineered to look and behave like a real arcade machine of those days and runs smoothly on the slowest vintage 386 hardware with standard VGA. Even an 8-bit VGA is sufficient to run it at a rock-solid 67 frames per second in its 16-color high-resolution mode. Running it at 67&nbsp;Hz probably sounds like an odd frequency, but it's actually the result of a safe default step-up in the VGA's pixel clock that causes no trouble on any display. You can find further technical details along with some tuning options in the Readme.</p>
 
-<p>Written in pure assembly, with no frameworks or abstractions, it squeezes every bit of performance out of the machine. This speed, paired with authentic coin-op presentation, brings the real arcade feel to the old iron. Ironically, I'm now becomming old iron myself. A few days ago was Christmas, and right now, I'm sitting here at my tinkering table staring at the vintage hardware, and it stares right back at me, both of us wondering where all the time has gone.</p>
+<p>Written in pure assembly, with no frameworks or abstractions, it squeezes every bit of performance out of the machine. This speed, paired with authentic coin-op presentation, brings the real arcade feel to the old iron. Ironically, I'm now becoming old iron myself. A few days ago was Christmas, and right now, I'm sitting here at my tinkering table staring at the vintage hardware, and it stares right back at me, both of us wondering where all the time has gone.</p>
 
 <p>Just like a real arcade machine, Galaxeus comes with a good old-fashioned attract mode. If you leave it alone on the title screen, it starts playing short demos to show off the game. And it doesn't just fly around erratically like I drive home after coding for 12 hours straight. I built a system that makes it look like a real player is holding the stick, pulling off proper maneuvers, last-second dodges, and aimed shots. I wanted the cabinet to feel alive when nobody is playing. Basically, it's my own little piece of fake AI. It actually went through a kind of training, playing 65,536 games - nothing like what you might imagine when thinking of real AI models, though. At the end of the day, it's still fake, but it works surprisingly well, and I'm quite proud of it. The whole thing fits into just 140 bytes. I like to call it Altman's wildest dream.</p>
 
@@ -63,7 +63,7 @@
    </a>
 </figure>
 
-<p>On top of the game, having an extra Monochrome or Hercules card installed automatically activates a dedicated text display for live in-game telemetry. This nerdy bonus started out purely as my debugging tool for the bare metal, and somehow evolved on its own into a full telemetry monitor just because it looked too good not to use. Well, it's perhaps a little over the top and eats up a precious 228 bytes, but man... it's cool. If you are really after those 228 bytes, you can always build it without this feature - I added a special switch for people who are fun at parties.</p>
+<p>On top of the game, having an extra Monochrome or Hercules card installed automatically activates a dedicated text display for live in-game telemetry. This nerdy bonus started out as a bare-metal debugging tool and somehow evolved into a full telemetry monitor just because it looked too good not to use. Well, it's perhaps a little over the top and eats up a precious 228 bytes, but man... it's cool. If you are really after those 228 bytes, you can always build it without this feature - I added a special switch for people who are fun at parties.</p>
 
 <p>Other near-hardware-level features include 11&nbsp;kHz 8-bit Sound Blaster DMA audio with 4 simultaneous channels, a CPU dead-stop between frames (HLT), saving high scores to the battery-backed CMOS, LEDs driven directly via the parallel port, Boot ROM support, and a bare-metal Floppy Booter with built-in configuration and disk-cloning options, all packed into the 512 bytes of the floppy disk boot sector.</p>
 
@@ -110,7 +110,7 @@
 
 <p>Galaxeus operates right at the hardware's edge and doesn't run quite as smoothly in emulators like DOSBox or 86Box as it does on real hardware. This is due to a fundamental architectural limitation in how they handle audio and video. Whenever the emulated frame rate differs from your display's native refresh, video and audio chunks may occasionally stutter during the transition to your monitor's actual refresh rate, regardless of how powerful your system is. Your PC might run <i>Cyberpunk 2077</i> in 8K at 144 FPS, and Galaxeus in the emulator could still stutter. The Readme provides some tips on how to work around this - I definitely got a few gray hairs over it.</p>
 
-<p>86Box handles things a little better than DOSBox, but still can't match real hardware. Ultimately, if you have a real machine, run Galaxeus on it. Nothing beats the smoothness, crispness, and authentic feel of the original silicon.</p>
+<p>86Box handles things a little better than DOSBox, but still can't match real hardware. If you have the hardware, run Galaxeus on it. Nothing beats the real thing - it will run completely smooth, with zero lag or stutter.</p>
 
 <p>Over time, I've found quite a few bugs in different emulators and reported them - some were fixed, others are still open. But when it comes to fixing bugs, nobody comes close to Miran Grča (OBattler) from 86Box. He doesn't waste words, and he doesn't waste time - he just fixes things at supernatural speed, and I'm very grateful for all the work he puts into his projects. Thanks, Miran!</p>
 
