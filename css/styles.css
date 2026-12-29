@@ -273,11 +273,6 @@ a {
         border-radius: 16px 16px 16px 16px;
 }
 
-/* dos text: can be used for vars, commands and batches */
-code.dos-txt {
-        font-size: 1.25em;
-}
-
 /* remove stray underline on image links */
 .main-screenshots a,
 .shots a {

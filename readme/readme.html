@@ -36,9 +36,9 @@
 
 <p>I strongly recommend taking a moment to read this; it will show you all available options and may offer some guidance should you encounter any difficulties. Some of the tuning parameters may have side effects; most of them are harmless.</p>
 
-<p>No special setup is required. Just run <code class="dos-txt">GALAXEUS.COM</code> at the DOS prompt, and it is ready to play.</p>
+<p>No special setup is required. Just run <code><b>GALAXEUS.COM</b></code> at the DOS prompt, and it is ready to play.</p>
 
-<p>Galaxeus reads the sound card configuration from the DOS <code class="dos-txt">BLASTER</code> variable. You can also set or override the Sound Blaster settings via the command line, which I'll explain further down. Most systems will already have this variable set properly anyway.</p>
+<p>Galaxeus reads the sound card configuration from the DOS <code><b>BLASTER</b></code> variable. You can also set or override the Sound Blaster settings via the command line, which I'll explain further down. Most systems will already have this variable set properly anyway.</p>
 
 <br>
 
@@ -50,9 +50,9 @@
     </a>
 </figure>
 
-<p>To make things easy, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading. I heard there are some good books available in Braille.</p>
+<p>To make things easy, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading - there are some good books available in Braille.</p>
 
-<p>If you don't know MAME, apply the first rule of the Hitchhiker's Guide: don't panic - I'll list the arcade controls a little further down.</p>
+<p>If you don't know MAME, remember the first rule of Douglas Adams' <i>Hitchhiker's Guide to the Galaxy</i> (also available in Braille): don't panic! I'll list the arcade controls a little further down.</p>
 
 <p>You can reset the persistent high score by pressing F1, and there is a built-in service screen for display calibration, which you can access by pressing F2. It disables border clipping and fills the border with a checkerboard pattern at 640 x 480, allowing your monitor's auto-adjust feature to calibrate the internal timings and center the image properly without pixel distortion. As a result, when you leave the calibration screen and border clipping is reactivated, the uncommon resolution of 544 x 480 will be crystal clear on your fooled display without any horizontal stretching.</p>
 
@@ -103,7 +103,7 @@
 
 <p>Your system must meet these minimum requirements:</p>
 <ul>
-    <li>80386SX 16 MHz</li>
+    <li>80386SX 16&nbsp;MHz</li>
     <li>Sound Blaster or compatible sound card</li>
     <li>Standard VGA card</li>
 </ul>
@@ -117,7 +117,7 @@
 
 <p>All Sound Blaster and compatible cards are supported, including the original Sound Blaster 1.0.</p>
 
-<p>Please ensure that the <code class="dos-txt">BLASTER</code> environment variable is set in your <code class="dos-txt">AUTOEXEC.BAT</code> to enable sound. If you encounter silence, check this setting.
+<p>Ensure that the <code><b>BLASTER</b></code> environment variable is set in your <code><b>AUTOEXEC.BAT</b></code> to enable sound. If you encounter silence, check this setting.
 For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h, and DMA channel 1, simply add this line:</p>
 
 <ul style="list-style-type: none;">
@@ -130,7 +130,7 @@ For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h,
    <li><code>GALAXEUS.COM A220 I5 D1</code></li>
 </ul>
 
-<p>These settings will be used regardless of whether a <code class="dos-txt">BLASTER</code> environment variable is present. Any settings provided on the command line override the values defined via <code class="dos-txt">BLASTER</code>, though.</p>
+<p>These settings will be used regardless of whether a <code><b>BLASTER</b></code> environment variable is present. Any settings provided on the command line override the values defined via <code><b>BLASTER</b></code>, though.</p>
 
 <p>Galaxeus automatically detects the presence of an optional MDA card and will then send game telemetry and debug data to the text display. It's a pretty cool and unique feature, and I highly recommend giving it a try.</p> 
 
@@ -183,7 +183,7 @@ Visual pinout of the PC's female LPT Backplate
 
 <p>Generally, Galaxeus won't run as smoothly under DOSBox as it does on native hardware. This is due to a fundamental architectural limitation: both DOSBox and DOSBox-X experience audio stuttering when the emulated frame rate is higher than the monitor's actual refresh rate. This occurs because the emulator somehow bundles video frames and audio data into tight, interdependent chunks.</p>
 
-<p>With these settings in the <code class="dos-txt">DOSBox-&lt;fork&gt;.conf</code>, you're on the safe side if the TFT of the host operating system runs at 60 Hz:</p>
+<p>With these settings in the <code><b>DOSBox-&lt;fork&gt;.conf</b></code>, you're on the safe side if the TFT of the host operating system runs at 60&nbsp;Hz:</p>
 
 <pre>
 vsyncmode = force
@@ -213,8 +213,8 @@ vsyncrate = 60
 
   <p><b>Compatibility Note for TFT/LCD Displays:</b><br><br>
 
-  Trying modes above 75 Hz on TFT or LCD displays is not recommended. Most modern flat panels cannot handle frequencies
-  past 75 Hz and will either go blank, display an "Out of Range" error, or malfunction entirely.</p>
+  Trying modes above 75&nbsp;Hz on TFT or LCD displays is not recommended. Most modern flat panels cannot handle frequencies
+  past 75&nbsp;Hz and will either go blank, display an "Out of Range" error, or malfunction entirely.</p>
 
   <p class="warning-title"><b>Use these advanced tuning features at your own risk!</b></p>
 </div>
@@ -223,18 +223,18 @@ vsyncrate = 60
 
 <h3 class="section-title">* * * 86Box * * *</h3>
 
-<p>Galaxeus runs better in 86Box than in DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight microstutter when emulators try to translate the DOS game's native 67 Hz output to the 60 Hz refresh rate of the host OS TFT monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it runs faster, not slower, so no real problems here.</p>
+<p>Galaxeus runs better in 86Box than in DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight microstutter when emulators try to translate the DOS game's native 67&nbsp;Hz output to the 60&nbsp;Hz refresh rate of the host OS TFT monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it runs faster, not slower, so no real problems here.</p>
 
-<p>However, running Galaxeus at 60 Hz gives a much smoother result on all emulators:</p>
+<p>However, running Galaxeus at 60&nbsp;Hz gives a smoother result on the emulators:</p>
 
 <ul style="list-style-type: none;">
-   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60 Hz screen refresh rate</code></li>
+   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60&nbsp;Hz screen refresh rate</code></li>
 </ul>
 
 <p>The /C switch is the pixel clock selector:</p>
 <ul>
-    <li><code>/C0 : 25.175 MHz / 60.0 Hz (available on all VGA cards)</code></li>
-    <li><code>/C1 : 28.322 MHz / 67.4 Hz (available on all VGA cards) *game default</code></li>
+    <li><code>/C0 : 25.175&nbsp;MHz / 60.0 Hz (available on all VGA cards)</code></li>
+    <li><code>/C1 : 28.322&nbsp;MHz / 67.4 Hz (available on all VGA cards) *game default</code></li>
     <li><code>/C2 : External Clock (some enhanced SVGA may set 34.500 MHz) &rarr; standard VGA cards will freeze</code></li>
     <li><code>/C3 : Reserved Clock (some enhanced SVGA may set 40.000 MHz) &rarr; standard VGA cards will freeze</code></li>
 </ul>
@@ -243,13 +243,13 @@ vsyncrate = 60
 
 <h3 class="section-title">* * * Exotic Real Hardware * * *</h3>
 
-<p>If you are playing on an old portable computer with an LCD or early TFT display, the exotic display controller may struggle with Galaxeus's 67 Hz vertical refresh rate. Again, you can start the game with the /C0 switch, which forces the VGA to use a 25 MHz pixel clock and a 60 Hz vertical refresh rate:</p>
+<p>If you are playing on an old portable computer with an LCD or early TFT display, the exotic display controller may struggle with Galaxeus's 67&nbsp;Hz vertical refresh rate. Again, you can start the game with the /C0 switch, which forces the VGA to use a 25&nbsp;MHz pixel clock and a 60&nbsp;Hz vertical refresh rate:</p>
 
 <ul style="list-style-type: none;">
-   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60 Hz screen refresh rate</code></li>
+   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60&nbsp;Hz screen refresh rate</code></li>
 </ul>
 
-<p>Note: At 60 Hz, Galaxeus will run slower (about 11%), because its internal timing is synchronized to the display's vertical refresh. But at least it runs.</p>
+<p>Note: At 60&nbsp;Hz, Galaxeus will run slower (about 11%), because its internal timing is synchronized to the display's vertical refresh. But at least it runs.</p>
 
 <br>
 
@@ -261,38 +261,38 @@ vsyncrate = 60
 
 <figure class="shots right">
     <a href="../viewer/viewer.html?img=../pics/89hz-crt.png"><img src="../pics/89hz-crt.png" alt="The Limit So Far">
-    <figcaption>The Limit so far: 89 Hz! &#8981;</figcaption>
+    <figcaption>The Limit so far: 89&nbsp;Hz! &#8981;</figcaption>
     </a>
 </figure>
 
-<p><code>GALAXEUS.COM /H1</code> will slightly increase V-sync by around 0.68 Hz.<p>
+<p><code><b>GALAXEUS.COM /H1</b></code> will slightly increase V-sync by around 0.68&nbsp;Hz.<p>
 
 <p>This happens because the slightly faster horizontal scanlines add up to boost the vertical refresh rate. The V-sync increase is non-linear since the math is inverse; each additional step gives an even bigger boost. This will make your VGA sweat a little more with each step down. The VGA doesn't care at all, but remember, your CRT's safe word is <em>ziiip</em>.</p>
 
 
 <p>Examples:</p>
 <ul>
-   <li><code>GALAXEUS.COM  /H4   &rarr; Gets you to 70 Hz/FPS on standard VGA</code></li>
-   <li><code>GALAXEUS.COM /H10   &rarr; Gets you to 75 Hz/FPS on standard VGA</code></li>
-   <li><code>GALAXEUS.COM /H18   &rarr; Gets you to 80 Hz/FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
-   <li><code>GALAXEUS.COM /H32   &rarr; Gets you to 89 Hz/FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
+   <li><code>GALAXEUS.COM  /H4   &rarr; Gets you to 70&nbsp;Hz/FPS on standard VGA</code></li>
+   <li><code>GALAXEUS.COM /H10   &rarr; Gets you to 75&nbsp;Hz/FPS on standard VGA</code></li>
+   <li><code>GALAXEUS.COM /H18   &rarr; Gets you to 80&nbsp;Hz/FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
+   <li><code>GALAXEUS.COM /H32   &rarr; Gets you to 89&nbsp;Hz/FPS on some VGA cards (CRTs only! TFTs will most likely fail)</code></li>
 </ul>
 <br>
-<p>The /H switch can be combined with /C. The rates above assume the default clock /C1 (28.322 MHz); with /C0 (25.175 MHz) they start from 60 Hz instead:</p>
+<p>The /H switch can be combined with /C. The rates above assume the default clock /C1 (28.322&nbsp;MHz); with /C0 (25.175&nbsp;MHz) they start from 60&nbsp;Hz instead:</p>
 
 <ul>
-   <li><code>GALAXEUS.COM /C0 /H4 &rarr; Combines both switches (starts from 60 Hz instead of 67.4 Hz) and gets you to about 62.4 Hz</code></li>
+   <li><code>GALAXEUS.COM /C0 /H4 &rarr; Combines both switches (starts from 60&nbsp;Hz instead of 67.4&nbsp;Hz) and gets you to about 62.4&nbsp;Hz</code></li>
 </ul>
 
 <br>
 
 <h4>HARDWARE LIMITATIONS:</h4>
 
-<p>How high you can go depends on your VGA card's VRAM speed, CRT controller, and DAC. However, all VGA cards I tested reached at least 75 Hz before showing problems. Based on my tests, you can expect most cards to reach around 78 Hz.</p>
+<p>How high you can go depends on your VGA card's VRAM speed, CRT controller, and DAC. However, all VGA cards I tested reached at least 75&nbsp;Hz before showing problems. Based on my tests, you can expect most cards to reach around 78&nbsp;Hz.</p>
 
-<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA managed a rock-solid 89 Hz/FPS on a CRT, running on my slow 80386SX test bench - completely free of stutter or visual distortion. Pushing the display refresh rate that high while maintaining a constant frame rate is pretty impressive for an ISA VGA card, especially when you consider that it's running on a cut-down 386SX with its limited 16-bit data bus!</p>
+<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA managed a rock-solid 89&nbsp;Hz/FPS on a CRT, running on my slow 80386SX test bench - completely free of stutter or visual distortion. Pushing the display refresh rate that high while maintaining a constant frame rate is pretty impressive for an ISA VGA card, especially when you consider that it's running on a cut-down 386SX with its limited 16-bit data bus!</p>
 
-<p>Nevertheless, all TFTs I've tested were incapable of interpreting a V-sync faster than 75 Hz. Therefore, I recommend trying to max out the settings only on modern multisync CRTs.</p>
+<p>Nevertheless, all TFTs I've tested were incapable of interpreting a V-sync faster than 75&nbsp;Hz. Therefore, I recommend trying to max out the settings only on modern multisync CRTs.</p>
 
 <br>
 
@@ -311,7 +311,7 @@ vsyncrate = 60
 
 <h3 class="section-title">* * * CPU Speed * * *</h3>
 
-<p>The program runs a small benchmark at startup and refuses to launch Galaxeus if the system is incapable of running at least ~1500 cycles/ms. You can force it to ignore this with the /S switch:</p>
+<p>Galaxeus runs a small benchmark at startup and exits if the system is incapable of running at least ~1500 cycles/ms. You can force it to ignore this with the /S switch:</p>
 
 <ul style="list-style-type: none;">
    <li><code>GALAXEUS.COM /S &rarr; Ignore CPU benchmark result at startup (slow PC)</code></li>
