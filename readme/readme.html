@@ -52,7 +52,7 @@
 
 <p>To make things easy, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading - there are some good books available in Braille.</p>
 
-<p>If you don't know MAME, remember the first rule of Douglas Adams' <i>Hitchhiker's Guide to the Galaxy</i> (also available in Braille): don't panic! I'll list the arcade controls a little further down.</p>
+<p>If you don't know MAME, remember the first rule of <i>The Hitchhiker's Guide to the Galaxy</i> (also available in Braille): don't panic! I'll list the arcade controls a little further down.</p>
 
 <p>You can reset the persistent high score by pressing F1, and there is a built-in service screen for display calibration, which you can access by pressing F2. It disables border clipping and fills the border with a checkerboard pattern at 640 x 480, allowing your monitor's auto-adjust feature to calibrate the internal timings and center the image properly without pixel distortion. As a result, when you leave the calibration screen and border clipping is reactivated, the uncommon resolution of 544 x 480 will be crystal clear on your fooled display without any horizontal stretching.</p>
 
@@ -288,9 +288,9 @@ vsyncrate = 60
 
 <h4>HARDWARE LIMITATIONS:</h4>
 
-<p>How high you can go depends on your VGA card's VRAM speed, CRT controller, and DAC. However, all VGA cards I tested reached at least 75&nbsp;Hz before showing problems. Based on my tests, you can expect most cards to reach around 78&nbsp;Hz.</p>
+<p>How high you can get depends on your VGA card's VRAM speed, CRT controller, and DAC. However, all VGA cards I tested reached at least 75&nbsp;Hz before showing problems. Based on my tests, you can expect most cards to reach around 78&nbsp;Hz.</p>
 
-<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA VGA managed a rock-solid 89&nbsp;Hz/FPS on a CRT, running on my slow 80386SX test bench - completely free of stutter or visual distortion. Pushing the display refresh rate that high while maintaining a constant frame rate is pretty impressive for an ISA VGA card, especially when you consider that it's running on a cut-down 386SX with its limited 16-bit data bus!</p>
+<p>During testing, the MCT-VGA-16 (TDVGA 3588 with the TD3588A chipset) was by far the fastest card. This 16-bit ISA monster managed a rock-solid 89&nbsp;Hz/FPS on a CRT, running on my slow 80386SX test bench - completely free of stutter or visual distortion. Pushing the display refresh rate that high while maintaining a constant frame rate is pretty impressive, especially when you consider that it's running on a cut-down 386SX CPU with its limited 16-bit data bus!</p>
 
 <p>Nevertheless, all TFTs I've tested were incapable of interpreting a V-sync faster than 75&nbsp;Hz. Therefore, I recommend trying to max out the settings only on modern multisync CRTs.</p>
 
