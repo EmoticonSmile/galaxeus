@@ -32,7 +32,7 @@
 
 <p>On top of that, you can't calculate the real execution speed of critical parts on paper. When you're really chasing cycles, you don't want to rely on an off-the-shelf profiler either. You're much better off writing your own low-level profiling code right into the engine. If you think otherwise, send me a message, and we'll meet at the park at midnight.</p>
 
-<p>The assembler is the notorious MASM, as NASM was not around in the early 90s when this project was started. I tried using AI to convert the MASM code to modern NASM. Well... forget it. It cannot be converted automatically; it has to be done by hand - and there aren't even any macros involved. At this point, I think MASM is our last line of defense against a full AI takeover. Just ask Claude - I'm pretty sure I gave him digital depression.</p>
+<p>The assembler is the notorious MASM. Back in the mid-'90s when this project started, I didn't even know NASM existed. I recently tried using AI to convert the MASM code to modern NASM. Well... forget it. It cannot be converted automatically; it has to be done by hand - and there aren't even any macros involved. At this point, I think MASM is our last line of defense against a full AI takeover. Just ask Claude - I'm pretty sure I gave him digital depression.</p>
 
 <p>In the end, I spent four months commenting the code properly. Of course, it already had tons of comments, but they were written in an embarrassing gibberish mix of German and English that I definitely didn't want to publish. And, yes, I insisted on doing it in authentic '80s arcade style, too. Let's be honest, you have to comment assembly like no other language. Without it, you can't expect anyone else below Rain Man level to read it, and even looking back at your own code from some time ago feels like trying to decipher alien technology from the Roswell UFO.</p>
 
@@ -55,12 +55,12 @@
     <li><b>CPU halting:</b> completely halting the CPU (HLT) when there is nothing to do. Click. Lights out!</li>
     <li><b>Stack hijacking:</b> using the CPU stack for high-speed bookkeeping of dirty VRAM bytes.</li>
     <li><b>VRAM access optimization:</b> fast alignment detection for optimized word reads and writes to VRAM.</li>
-    <li><b>Custom VGA mode:</b> dropping low-resolution Mode X and customizing the high-resolution 640x480 planar mode for two pages with 16 colors at chwispy 544x480 and slurpee 67&nbsp;Hz.</li>
+    <li><b>Custom VGA mode:</b> dropping low-resolution Mode X and customizing the high-resolution 640&times;480 planar mode for two pages with 16 colors at chwispy 544&times;480 and slurpee 67&nbsp;Hz.</li>
 </ul>
 
-<p>As mentioned, the entire monolithic binary is currently only 55.1 KB. This includes all game logic, graphics, and full 11&nbsp;kHz 8-bit digital audio samples for the Sound Blaster. If you drop the sample data, the game engine alone is just 12.5 KB (for comparison: the text on this page is already about 5.2 KB).</p>
+<p>As mentioned, the entire monolithic binary is currently only 55.1&nbsp;KB. This includes all game logic, graphics, and full 11&nbsp;kHz 8-bit digital audio samples for the Sound Blaster. If you drop the sample data, the game engine alone is just 12.5&nbsp;KB (for comparison: the text on this page is already about 5.2&nbsp;KB).</p>
 
-<p>For the sound, I completely opted out of FM synthesis, as I've always found its distinctive tone slightly weird, and somehow a bit cheap. I could have saved tons of memory with FM, but real samples were the only way to get that punchy, authentic arcade sound.</p>
+<p>For the sound, I completely opted out of FM synthesis, as I've always found its distinctive tone slightly weird and somehow a bit cheap. I could have saved tons of memory with FM, but real samples were the only way to get that punchy, authentic arcade sound.</p>
 
 <p>Over time, I discovered a few bugs in emulators and reported them - some were fixed, others are still open. But when it comes to fixing bugs, nobody comes close to Miran Grča (OBattler) from 86Box. He doesn't waste words, and he doesn't waste time - he just fixes things at supernatural speed, and I'm very grateful for all the work he puts into his projects. Thanks, Miran!</p>
 

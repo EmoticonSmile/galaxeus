@@ -38,7 +38,7 @@
 
 <p>No special setup is required. Just run <code><b>GALAXEUS.COM</b></code> at the DOS prompt, and it is ready to play.</p>
 
-<p>Galaxeus reads the sound card configuration from the DOS <code><b>BLASTER</b></code> variable. You can also set or override the Sound Blaster settings via the command line, which I'll explain further down. Most systems will already have this variable set properly anyway.</p>
+<p><b>Galaxeus</b> reads the sound card configuration from the DOS <code><b>BLASTER</b></code> variable. You can also set or override the Sound Blaster settings via the command line, which I'll explain further down. Most systems will already have this variable set properly anyway.</p>
 
 <br>
 
@@ -50,11 +50,11 @@
     </a>
 </figure>
 
-<p>To make things easy, <b>Galaxeus</b> uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading - there are some good books available in Braille.</p>
+<p>To make things easy, Galaxeus uses the default <b>MAME</b> keyboard controls, so anyone familiar with arcade emulators can jump right in and hunt for the high score. The default high score is 000000. If you can't beat that, consider taking up a different hobby, like reading - there are some good books available in Braille.</p>
 
 <p>If you don't know MAME, remember the first rule of <i>The Hitchhiker's Guide to the Galaxy</i> (also available in Braille): don't panic! I'll list the arcade controls a little further down.</p>
 
-<p>You can reset the persistent high score by pressing F1, and there is a built-in service screen for display calibration, which you can access by pressing F2. It disables border clipping and fills the border with a checkerboard pattern at 640 x 480, allowing your monitor's auto-adjust feature to calibrate the internal timings and center the image properly without pixel distortion. As a result, when you leave the calibration screen and border clipping is reactivated, the uncommon resolution of 544 x 480 will be crystal clear on your fooled display without any horizontal stretching.</p>
+<p>You can reset the persistent high score by pressing F1, and there is a built-in service screen for display calibration, which you can access by pressing F2. It disables border clipping and fills the border with a checkerboard pattern at 640&times;480, allowing your monitor's auto-adjust feature to calibrate the internal timings and center the image properly without pixel distortion. As a result, when you leave the calibration screen and border clipping is reactivated, the uncommon resolution of 544&times;480 will be crystal clear on your fooled display without any horizontal stretching.</p>
 
 <p>The service functions are locked during active gameplay.</p>
 
@@ -223,7 +223,7 @@ vsyncrate = 60
 
 <h3 class="section-title">* * * 86Box * * *</h3>
 
-<p>Galaxeus runs better in 86Box than in DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight micro-stutter when emulators try to translate the DOS game's native 67&nbsp;Hz output to the 60&nbsp;Hz refresh rate of the host OS TFT monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it runs faster, not slower, so no real problems here.</p>
+<p>Galaxeus runs better in 86Box than in DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight micro-stutter when emulators try to translate the DOS game's native 67&nbsp;Hz output to the refresh rate of the host's monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it seems to run faster, not slower, so no real problems here.</p>
 
 <p>However, running Galaxeus at 60&nbsp;Hz gives a smoother result on the emulators:</p>
 
@@ -298,10 +298,10 @@ vsyncrate = 60
 
 <h3 class="section-title">* * * Higher Vertical Resolutions * * *</h3>
 
-<p>The Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline, making it 544 x 481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
+<p>The Galaxeus screen resolution isn't actually maxed out. There is enough leftover video memory to squeeze in one extra scanline, making it 544&times;481. Since hardware usually expects a standard 480 lines, I played it safe and didn't make this the default (better not provoke the picky TFT controllers). However, if you want to live on the edge and claim that bonus line of pixels, you can unlock it like this:</p>
 
 <ul>
-   <li><code>GALAXEUS.COM /V1 &rarr; Increases the resolution from 544 x 480 to 544 x 481</code></li>
+   <li><code>GALAXEUS.COM /V1 &rarr; Increases the resolution from 544&times;480 to 544&times;481</code></li>
    <li><code>GALAXEUS.COM /Vx &rarr; Generally adds x scanlines to the standard 480 vertical resolution</code></li>
 </ul>
 
