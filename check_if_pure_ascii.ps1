@@ -1,1 +1,0 @@
-﻿Get-ChildItem -Include *.html,*.htm,*.css,*.js -Recurse | Select-String -Pattern '[^\x00-\x7F]'; pause
