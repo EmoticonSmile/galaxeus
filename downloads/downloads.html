@@ -24,29 +24,43 @@
 
 <a href="../viewer/viewer.html?img=../pics/bed_handing_tape.png"><img src="../pics/bed_handing_tape.png" alt="Handing the Tape" class="header-round"></a>
 
-<p>Want to give <b>Galaxeus</b> a spin? Wanna take a ride? Grab the files below to run it in real DOS or DOSBox, boot it straight from a real floppy disk (assuming you can still find one without bad sectors!), or burn it onto a 64&nbsp;KB EPROM for a true diskless network card boot. No multi-gigabyte updates, no bloated game engines - just 55.1&nbsp;KB of hand-crafted x86 code where every byte counts. And yet there is still more than 8&nbsp;KB of free memory left!</p>
-
-<br>
+<p>Want to give <b>Galaxeus</b> a spin? Wanna take a ride? Grab the files below to run it in real DOS or DOSBox, boot it straight from a real floppy disk (assuming you can still find one without bad sectors!), or burn it onto a 64&nbsp;KB EPROM for a true diskless network card boot. No multi-gigabyte files - just 55.1&nbsp;KB of hand-crafted x86 code, and yet there is still more than 8&nbsp;KB of free memory left!</p>
 
 <div class="dl">
-  <a href="GALAXEUS.ZIP" download onclick="hit('dos')">GALAXEUS.ZIP</a>
+  <a href="GALAXEUS.ZIP" download onclick="hit('dos')">&darr; GALAXEUS.ZIP</a>
   <small>Galaxeus <span class="version">v</span> for DOS</small>
   <code>Total downloads: <span id="dos">...</span></code>
 </div>
 
 <div class="dl">
-  <a href="GALAXEUS.IMG" download onclick="hit('img')">GALAXEUS.IMG</a>
+  <a href="GALAXEUS.IMG" download onclick="hit('img')">&darr; GALAXEUS.IMG</a>
   <small>Galaxeus <span class="version">v</span> 1.44&nbsp;MB Floppy Booter Image</small>
   <code>Total downloads: <span id="img">...</span></code>
 </div>
 
 <div class="dl">
-  <a href="GALAXEUS.BIN" download onclick="hit('rom')">GALAXEUS.BIN</a>
+  <a href="GALAXEUS.BIN" download onclick="hit('rom')">&darr; GALAXEUS.BIN</a>
   <small>Galaxeus <span class="version">v</span> 64&nbsp;KB BOOT ROM for NICs<br>Sound Blaster Settings: IRQ 5, I/O 220, DMA 1</small>
   <code>Total downloads: <span id="rom">...</span></code>
 </div>
 
-<a href="../index.html" class="back-button left">&nbsp;&nbsp;back</a>
+<div class="dl">
+  <a href="GLXS_SRC.ZIP" download onclick="hit('src10:56 31.12.2026')">&darr; GLXS_SRC.ZIP</a>
+  <small>Galaxeus <span class="version">v</span> Source Code </small>
+  <code>Total downloads: <span id="src">...</span></code>
+</div>
+
+<p style="margin-top: 2em; font-family: monospace;">&gt; End of Tape. <span class="cursor">_</span></p>
+
+<!-- hazard stripe:
+     - background: Semi-transparent dark gray fill + a single 10px-tall -45deg hazard stripe centered vertically
+     - padding: 8px top/bottom -->
+
+<div style="background:
+  repeating-linear-gradient(-45deg, #ffd700 0, #ffd700 8px, #1a1a1a 8px, #1a1a1a 16px) center / 100% 10px no-repeat,
+  rgba(32, 32, 32, 0.2);
+  padding: 8px">
+</div>
 
 </div>
 
@@ -67,6 +81,7 @@ function hit(id) { count(id, 'hit'); }
 count('dos', 'get');
 count('img', 'get');
 count('rom', 'get');
+count('src', 'get');
 </script>
 
 

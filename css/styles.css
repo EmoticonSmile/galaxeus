@@ -59,13 +59,13 @@ a {
 .header-style {
         text-align: center;
      /* padding: top right bottom left */
-        padding: 40px 0px 48px 0px;
+        padding: 32px 0px 48px 0px;
 }
 
 /* subpage headers */
 .header-style.sub {
      /* padding: top right bottom left */
-        padding: 40px 0px 16px 0px;
+        padding: 32px 0px 16px 0px;
 }
 
 /* centered circular graphic under header */
@@ -332,7 +332,7 @@ a {
         border-radius: 16px 16px 16px 16px;
 }
 
-/* top-right close button overlay */
+/* top-right close button 10:50 31.12.2026overlay */
 #close-btn {
         position: absolute;
         top: 2px; right: 2px;
@@ -349,13 +349,13 @@ a {
 /* download buttons and counters (*** downloads.html ****) */
 .dl {
      /* margin: top right bottom left */
-        margin: 24px 0px 24px 0px;
+        margin: 24px 0px 12px 0px;
 }
 
 .dl a {
         display: inline-block;
      /* padding: top right bottom left */
-        padding: 6px 16px 6px 16px;
+        padding: 4px 12px 4px 12px;
         background: #007bff;
         color: #ffffff;
         font-family: ui-monospace, Menlo, Consolas, monospace;
