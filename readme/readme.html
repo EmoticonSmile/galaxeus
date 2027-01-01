@@ -36,8 +36,9 @@
 
 <p>I strongly recommend taking a moment to read this; it will show you all available options and may offer some guidance should you encounter any difficulties. Some of the tuning parameters may have side effects; most of them are harmless.</p>
 
+<br>
 
-<h3 class="section-title">* * * DOS COM-FILE on real Hardware * * *</h3>
+<h3 class="section-title">* * * DOS .COM on real Hardware * * *</h3>
 
 <p>No special setup is required for Galaxeus under DOS on real hardware. Just run <code><b>GALAXEUS.COM</b></code> at the DOS prompt, and it is ready to play.</p>
 
@@ -45,7 +46,7 @@
 
 <br>
 
-<h3 class="section-title">* * * Keys and Service Screen * * *</h3>
+<h4 class="section-title">* * * Keys and Service Screen * * *</h4>
 
 <figure class="shots">
     <a href="../viewer/viewer.html?img=../pics/scr_cal-crt.png"><img src="../pics/scr_cal-crt.png" alt="The Service Screen">
@@ -102,7 +103,7 @@
 
 <br>
 
-<h3 class="section-title">* * * Requirements * * *</h3>
+<h4 class="section-title">* * * Requirements * * *</h4>
 
 <p>Your system must meet these minimum requirements:</p>
 <ul>
@@ -141,7 +142,7 @@ For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h,
 
 <br>
 
-<h3 class="section-title">* * * Blinkenlights * * *</h3>
+<h4 class="section-title">* * * Blinkenlights * * *</h4>
 
 <p>If parallel ports are found, Galaxeus will assume that there are LEDs connected to the <strong>highest port</strong> and set them accordingly:</p> 
 
@@ -176,6 +177,7 @@ Visual pinout of the PC's female LPT Backplate
 <em>Warning:</em> Be careful when fiddling around with LEDs on the parallel ports, as shorting the pins can burn out the unprotected chips instantly. Avoid using onboard ports; you're much safer with cheap add-on cards. While some sources claim that certain ports cannot provide enough current to drive LEDs directly, testing across dozens of cards has shown that every single one was capable of providing enough current for this off-label use with modern LEDs.
 </p>
 
+<br>
 
 <h3 class="section-title">* * * Bare Metal Boot ROM * * *</h3>
 
@@ -185,7 +187,7 @@ and it boots directly into Galaxeus.</p>
 <p>Because there is no command line or BLASTER variable on bare metal, the Boot ROM uses fixed Sound Blaster settings:<p>
 
 <ul style="list-style-type: none;">
-   <li><code>I/O Address: 220h  IRQ: 5  DMA:1  (A220 I5 D1)</li>
+   <li><code>I/O Address: 220h  IRQ: 5  DMA:1  (A220 I5 D1)</code></li>
 </ul>
 
 <p>Important CMOS Warning:<br>
@@ -193,6 +195,8 @@ To save your high score and three-letter initials without a disk drive, the Boot
 
 <p>If you have a second hard drive configured in the BIOS, write down its parameters and disable it first (the Galaxeus ROM will disable it anyway). No
 need to physically unplug the drive, though.<p>
+
+<br>
 
 <h3 class="section-title">* * * DOSBox and Friends * * *</h3>
 
@@ -265,7 +269,7 @@ vsyncrate = 60
 
 <p>You can select the VGA's pixel clock rate via the /C switch, which changes how fast each scanline is drawn. A higher clock results in a faster H-sync, and therefore a higher V-sync rate:</p>
 <ul style="list-style-type: none;">
-   <li><code>GALAXEUS.COM /C0 reduces the pixel clock to 25.175&nbspMHz giving you 60.0&nbspHz</li>
+   <li><code>GALAXEUS.COM /C0 reduces the pixel clock to 25.175&nbspMHz giving you 60.0&nbspHz</code></li>
 </ul>
 
 <p>The /C switch is the pixel clock selector:</p>
