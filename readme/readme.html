@@ -36,7 +36,10 @@
 
 <p>I strongly recommend taking a moment to read this; it will show you all available options and may offer some guidance should you encounter any difficulties. Some of the tuning parameters may have side effects; most of them are harmless.</p>
 
-<p>No special setup is required. Just run <code><b>GALAXEUS.COM</b></code> at the DOS prompt, and it is ready to play.</p>
+
+<h3 class="section-title">* * * DOS COM-FILE on real Hardware * * *</h3>
+
+<p>No special setup is required for Galaxeus under DOS on real hardware. Just run <code><b>GALAXEUS.COM</b></code> at the DOS prompt, and it is ready to play.</p>
 
 <p><b>Galaxeus</b> reads the sound card configuration from the DOS <code><b>BLASTER</b></code> variable. You can also set or override the Sound Blaster settings via the command line, which I'll explain further down. Most systems will already have this variable set properly anyway.</p>
 
@@ -115,7 +118,9 @@
 </ul>
 
 
-<p>All Sound Blaster and compatible cards are supported, including the original Sound Blaster 1.0.</p>
+<p>All Sound Blaster and compatible cards are supported, including the original Sound Blaster 1.0. On bare metal, only driverless ISA cards work, though.</p>
+
+<p>Whenever a sound card requires an initialization driver or extra setup even for DOS, like ESS, Crystal, or OPTi-based cards, it won't work on bare metal.</p>
 
 <p>Ensure that the <code><b>BLASTER</b></code> environment variable is set in your <code><b>AUTOEXEC.BAT</b></code> to enable sound. If you encounter silence, check this setting.
 For example, if your Sound Blaster is configured to use IRQ 5, I/O address 220h, and DMA channel 1, simply add this line:</p>
@@ -171,7 +176,23 @@ Visual pinout of the PC's female LPT Backplate
 <em>Warning:</em> Be careful when fiddling around with LEDs on the parallel ports, as shorting the pins can burn out the unprotected chips instantly. Avoid using onboard ports; you're much safer with cheap add-on cards. While some sources claim that certain ports cannot provide enough current to drive LEDs directly, testing across dozens of cards has shown that every single one was capable of providing enough current for this off-label use with modern LEDs.
 </p>
 
-<br>
+
+<h3 class="section-title">* * * Bare Metal Boot ROM * * *</h3>
+
+<p>Galaxeus is also available as a standalone 64&nbsp;KB Option ROM image. You can burn it onto a standard 64&nbsp;KB EPROM/EEPROM chip (such as a 27C512) and plug it into a network card's Boot ROM socket, or any ISA ROM card capable of handling 64&nbsp;KB. No hard drive, no floppy, no DOS required - just power on the machine
+and it boots directly into Galaxeus.</p>
+
+<p>Because there is no command line or BLASTER variable on bare metal, the Boot ROM uses fixed Sound Blaster settings:<p>
+
+<ul style="list-style-type: none;">
+   <li><code>I/O Address: 220h  IRQ: 5  DMA:1  (A220 I5 D1)</li>
+</ul>
+
+<p>Important CMOS Warning:<br>
+To save your high score and three-letter initials without a disk drive, the Boot ROM writes directly to the PC's battery-backed CMOS RAM. It uses the configuration bytes normally reserved for Hard Drive #2 (Type 47 user-defined parameters), which means it will overwrite your second hard drive's BIOS settings. Do not run the Boot ROM on a machine with a second hard drive configured in the BIOS.</p>
+
+<p>If you have a second hard drive configured in the BIOS, write down its parameters and disable it first (the Galaxeus ROM will disable it anyway). No
+need to physically unplug the drive, though.<p>
 
 <h3 class="section-title">* * * DOSBox and Friends * * *</h3>
 
@@ -189,6 +210,26 @@ Visual pinout of the PC's female LPT Backplate
 vsyncmode = force
 vsyncrate = 60
 </pre>
+
+<p>Galaxeus runs better in 86Box than in DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight micro-stutter when emulators try to translate the DOS game's native 67&nbsp;Hz output to the refresh rate of the host's monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it seems to run faster, not slower, so no real problems here.</p>
+
+<p>However, running Galaxeus at 60&nbsp;Hz gives a smoother result on the emulators:</p>
+
+<ul style="list-style-type: none;">
+   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60&nbsp;Hz screen refresh rate</code></li>
+</ul>
+
+<br>
+
+<h3 class="section-title">* * * Exotic Real Hardware * * *</h3>
+
+<p>If you are playing on an old portable computer with an LCD or early TFT display, the exotic display controller may struggle with Galaxeus' 67&nbsp;Hz vertical refresh rate. Again, you can start the game with the /C0 switch, which forces the VGA to use a 25&nbsp;MHz pixel clock and a 60&nbsp;Hz vertical refresh rate:</p>
+
+<ul style="list-style-type: none;">
+   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60&nbsp;Hz screen refresh rate</code></li>
+</ul>
+
+<p>Note: At 60&nbsp;Hz, Galaxeus will run slower (about 11%), because its internal timing is synchronized to the display's vertical refresh. But at least it runs.</p>
 
 <br>
 
@@ -222,14 +263,9 @@ vsyncrate = 60
 
 <br>
 
-<h3 class="section-title">* * * 86Box * * *</h3>
-
-<p>Galaxeus runs better in 86Box than in DOSBox, but still not as smoothly as on native hardware. Somehow, there is always a slight micro-stutter when emulators try to translate the DOS game's native 67&nbsp;Hz output to the refresh rate of the host's monitor - you just can't get rid of it. Another flaw is that 86Box's cycle emulation shows up to a 40% variance compared to real hardware. But it seems to run faster, not slower, so no real problems here.</p>
-
-<p>However, running Galaxeus at 60&nbsp;Hz gives a smoother result on the emulators:</p>
-
+<p>You can select the VGA's pixel clock rate via the /C switch, which changes how fast each scanline is drawn. A higher clock results in a faster H-sync, and therefore a higher V-sync rate:</p>
 <ul style="list-style-type: none;">
-   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60&nbsp;Hz screen refresh rate</code></li>
+   <li><code>GALAXEUS.COM /C0 reduces the pixel clock to 25.175&nbspMHz giving you 60.0&nbspHz</li>
 </ul>
 
 <p>The /C switch is the pixel clock selector:</p>
@@ -239,18 +275,6 @@ vsyncrate = 60
     <li><code>/C2 : External Clock (some enhanced SVGA may set 34.500 MHz) &rarr; standard VGA cards will freeze</code></li>
     <li><code>/C3 : Reserved Clock (some enhanced SVGA may set 40.000 MHz) &rarr; standard VGA cards will freeze</code></li>
 </ul>
-
-<br>
-
-<h3 class="section-title">* * * Exotic Real Hardware * * *</h3>
-
-<p>If you are playing on an old portable computer with an LCD or early TFT display, the exotic display controller may struggle with Galaxeus' 67&nbsp;Hz vertical refresh rate. Again, you can start the game with the /C0 switch, which forces the VGA to use a 25&nbsp;MHz pixel clock and a 60&nbsp;Hz vertical refresh rate:</p>
-
-<ul style="list-style-type: none;">
-   <li><code>GALAXEUS.COM /C0 &rarr; Sets 60&nbsp;Hz screen refresh rate</code></li>
-</ul>
-
-<p>Note: At 60&nbsp;Hz, Galaxeus will run slower (about 11%), because its internal timing is synchronized to the display's vertical refresh. But at least it runs.</p>
 
 <br>
 
